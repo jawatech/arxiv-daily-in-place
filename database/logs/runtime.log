@@ -53668,3 +53668,807 @@ KeyError: 'paper_summary_zh'
 2026-11-29 03:30:03.831 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
 2026-11-29 03:30:03.849 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.24650: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
 2026-11-29 03:30:03.850 +08:00 | SUCCESS  | __main__:parse:273 - handle [4/4] | topic=`AI` subtopic=`Medical`
+2026-11-29 13:20:12.079 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:12.119 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34942: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:12.216 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:12.231 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34935: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:12.315 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:12.330 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34928: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:12.412 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:12.426 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34923: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:12.501 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:12.516 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34920: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:12.596 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:12.610 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34899: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:12.691 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:12.705 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34887: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:12.791 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:12.805 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34875: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:12.891 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:12.906 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34868: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:12.985 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:12.999 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34864: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:13.089 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:13.104 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34862: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:13.191 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:13.206 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34858: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:13.279 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:13.294 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34843: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:13.372 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:13.386 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34841: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:13.465 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:13.480 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34832: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:13.556 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:13.571 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34831: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:13.659 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:13.675 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34830: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:13.766 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:13.788 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34823: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:13.870 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:13.885 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34819: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:13.888 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:13.906 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34920: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:13.962 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:13.980 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34816: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:13.994 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:14.009 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34852: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:14.076 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:14.090 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34813: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:14.096 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:14.114 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34841: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:14.175 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:14.193 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34811: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:14.208 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:14.222 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34831: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:14.291 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:14.305 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34785: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:14.308 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:14.325 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34823: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:14.389 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:14.403 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34777: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:14.406 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:14.423 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34762: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:14.490 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:14.504 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34776: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:14.510 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:14.528 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34708: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:14.590 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:14.604 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34770: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:14.609 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:14.623 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34690: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:14.684 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:14.699 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34762: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:14.704 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:14.718 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34687: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:14.781 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:14.796 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34760: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:14.798 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:14.812 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34681: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:14.909 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:14.913 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:14.927 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34758: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:14.932 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34675: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.076 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.091 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34656: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.094 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.107 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34751: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.181 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.195 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34576: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.200 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.214 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34725: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.273 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.287 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34529: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.289 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.307 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34708: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.402 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.420 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34509: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.422 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.440 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34707: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.486 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.500 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34756: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.506 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.523 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34432: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.526 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.540 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34698: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.582 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.597 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34575: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.602 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.619 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34400: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.623 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.637 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34690: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.679 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.693 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34539: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.696 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.717 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34373: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.725 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.742 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34687: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.781 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.796 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34250: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.803 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.820 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34341: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.824 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.837 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34686: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.875 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.890 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34247: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.915 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.930 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34327: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.932 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.946 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34681: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:15.978 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:15.992 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34230: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.015 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.030 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34254: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.032 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.052 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34680: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.068 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.082 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34169: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.110 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.125 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34250: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.127 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.141 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34675: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.163 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.176 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33909: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.218 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.221 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.234 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34247: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.239 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34671: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.280 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.294 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33897: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.321 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.335 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34179: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.338 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.352 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34662: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.380 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.394 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33836: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.420 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.435 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34099: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.437 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.455 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34656: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.483 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.498 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33821: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.526 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.536 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.543 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34042: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.555 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34644: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.589 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.604 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33788: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.633 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.642 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.649 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34025: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.661 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34635: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.684 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.698 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33775: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.752 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.756 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.773 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34627: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.779 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34019: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.785 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.806 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33263: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.857 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.875 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33961: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.878 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.892 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.899 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34623: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.911 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33074: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.965 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.983 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33871: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:16.986 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:16.995 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.002 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34612: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.017 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33012: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.073 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.091 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33848: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.093 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.108 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34603: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.110 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.128 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32734: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.190 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.209 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33822: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.211 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.215 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.229 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34579: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.238 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32657: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.312 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.317 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.334 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33806: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.340 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33236: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.349 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.370 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34576: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.413 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.429 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.436 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33234: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.449 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33749: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.452 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.469 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34575: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.535 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.553 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32384: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.556 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.561 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.573 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34550: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.578 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33748: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.636 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.651 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32344: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.674 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.678 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.691 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33747: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.697 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34545: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.743 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.757 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32247: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.771 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.788 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33745: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.801 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.815 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34539: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.847 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.862 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32188: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.885 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.899 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33741: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.901 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.918 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34529: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:17.974 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.987 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:17.994 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32021: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.008 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.015 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33726: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.034 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34521: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.047 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.062 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34563: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.084 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.098 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31851: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.104 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.112 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.126 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34509: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.131 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33700: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.163 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.182 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34398: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.185 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.207 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31849: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.225 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.234 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.240 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33692: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.262 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34505: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.274 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.292 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34248: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.296 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.316 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31693: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.333 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.346 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33676: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.349 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.367 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34492: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.397 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.401 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.418 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34247: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.424 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31686: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.431 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.456 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33670: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.458 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.472 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34491: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.509 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.527 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31684: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.530 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.544 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.554 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33879: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.566 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33563: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.569 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.590 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34474: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.625 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.640 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31132: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.664 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.669 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.683 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33519: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.686 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.693 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33821: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.705 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34466: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.729 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.743 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31096: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.786 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.791 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.795 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.808 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33510: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.815 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33012: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.820 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34440: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.852 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.867 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31064: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.902 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.908 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.916 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34435: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.922 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33497: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.924 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.942 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33010: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:18.973 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:18.992 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31051: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.008 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.021 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.028 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34430: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.040 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33470: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.043 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.061 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32991: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.085 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.099 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31012: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.127 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.143 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34428: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.146 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.150 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.170 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32734: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.175 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33428: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.192 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.207 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.30990: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.246 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.254 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.268 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34427: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.271 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.282 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33399: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.294 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32384: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.304 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.322 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.30983: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.367 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.371 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.387 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33158: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.389 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.397 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34420: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.416 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32343: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.434 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.448 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.30916: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.492 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.497 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.501 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.516 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34414: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.522 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33266: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.527 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32324: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.567 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.582 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.30390: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.615 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.620 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.634 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33119: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.637 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.644 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32247: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.664 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34407: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.682 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.697 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.30286: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.736 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.755 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32188: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.761 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.765 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.782 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33086: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.787 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34402: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.789 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.810 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29989: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.856 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.871 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32168: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.873 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.877 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.899 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33262: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.904 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34400: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.917 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.938 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29978: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.971 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.986 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32084: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:19.988 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:19.992 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.009 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33048: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.014 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34398: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.043 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.058 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29969: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.086 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.096 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.104 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31855: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.110 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34397: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.117 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.141 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32997: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.144 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.158 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29870: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.202 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.217 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34373: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.223 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.240 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31767: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.246 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.261 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.268 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32802: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.284 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29859: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.313 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.332 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34366: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.334 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.350 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.357 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31693: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.373 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32782: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.390 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.409 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29847: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.415 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.440 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34363: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.454 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.458 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.473 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32772: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.482 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31559: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.499 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.516 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29771: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.529 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.547 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34351: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.563 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.578 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.33242: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.581 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.601 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31522: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.619 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.633 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29592: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.637 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.655 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34331: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.679 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.689 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.699 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32663: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.711 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31498: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.718 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.739 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29545: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.754 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.767 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34328: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.781 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.800 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32646: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.803 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.825 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31064: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.832 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.851 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29477: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.874 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.897 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34327: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.900 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.914 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32639: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.917 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.942 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.30990: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:20.956 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:20.971 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29368: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.008 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.019 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.027 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34303: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.032 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.039 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32610: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.058 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.30916: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.060 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.082 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29286: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.118 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.136 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34298: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.142 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.158 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.165 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32566: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.167 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.181 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.30895: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.186 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29243: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.222 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.237 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34292: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.266 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.281 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32474: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.283 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.288 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.297 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29151: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.306 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.30816: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.334 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.349 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34290: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.380 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.392 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.400 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32344: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.402 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.415 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.30670: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.421 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29099: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.452 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.466 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34278: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.502 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.508 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.517 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32316: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.519 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.526 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.30624: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.541 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29003: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.564 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.578 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34275: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.608 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.617 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.624 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32303: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.638 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.648 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.30494: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.661 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.28986: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.664 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.684 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34270: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.710 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.727 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32247: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.733 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.750 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.30286: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.753 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.767 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.28719: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.796 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.810 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.817 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34254: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.830 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32114: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.855 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.868 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.30190: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.871 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.888 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.28680: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.917 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.922 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.936 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34250: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.941 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32085: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.970 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.976 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:21.983 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.30163: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:21.989 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.28586: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.024 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.038 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34249: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.041 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.055 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32046: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.082 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.087 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.096 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.28576: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.102 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.30130: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.128 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.142 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34247: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.144 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.166 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32022: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.184 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.198 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.28560: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.204 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.217 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29847: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.224 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.241 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34230: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.257 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.272 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.32021: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.301 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.318 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.28497: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.321 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.336 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29811: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.339 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.360 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34215: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.367 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.384 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31932: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.424 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.439 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.28405: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.442 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.460 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29805: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.480 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.494 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34207: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.497 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.514 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31895: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.549 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.556 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.569 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.28283: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.575 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29792: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.577 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.591 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34190: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.612 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.626 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31848: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.667 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.673 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.677 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.685 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29493: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.704 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27895: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.710 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34183: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.727 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.741 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31833: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.766 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.780 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29475: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.802 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.811 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.824 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27876: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.826 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.834 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34181: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.852 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31771: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.875 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.890 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29368: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.910 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.919 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.926 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.34179: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.928 +08:00 | SUCCESS  | __main__:parse:273 - handle [1/4] | topic=`AI` subtopic=`LLM`
+2026-11-29 13:20:22.943 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27810: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.956 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.975 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31682: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:22.978 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:22.995 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.29113: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.029 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.049 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27783: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.065 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.080 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31638: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.083 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.100 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.28834: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.133 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.146 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27427: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.160 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.178 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31614: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.194 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.213 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.28777: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.226 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.239 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27425: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.262 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.277 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31571: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.303 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.318 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.28497: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.347 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.360 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27390: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.363 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.377 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31558: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.403 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.418 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.28441: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.453 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.467 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27302: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.470 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.491 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31475: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.505 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.519 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.28405: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.550 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.563 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27283: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.566 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.586 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31429: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.600 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.613 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.28354: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.644 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.659 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27206: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.661 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.679 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31427: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.707 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.721 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27915: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.748 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.763 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.28175: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.765 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.783 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31198: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.813 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.827 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27910: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.864 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.871 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.880 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27183: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.886 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31135: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.921 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.935 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27799: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.962 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.976 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27142: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:23.979 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:23.996 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31346: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.018 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.031 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27401: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.054 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.068 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27057: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.082 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.100 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31117: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.114 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.132 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27390: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.145 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.159 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27007: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.191 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.205 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31115: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.208 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.226 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27368: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.263 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.281 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.26936: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.302 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.317 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31076: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.320 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.338 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27260: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.368 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.386 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.26900: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.400 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.414 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31063: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.448 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.464 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27142: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.467 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.486 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.26806: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.504 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.518 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.31056: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.564 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.569 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.583 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27125: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.592 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.26794: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.608 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.622 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.30934: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.669 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.677 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.690 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.28154: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.696 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27100: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.698 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.716 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.30816: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.772 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.786 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.26598: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.793 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.810 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27032: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.812 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.830 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.30785: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.831 +08:00 | SUCCESS  | __main__:parse:273 - handle [2/4] | topic=`AI` subtopic=`Knowledge Graphs`
+2026-11-29 13:20:24.873 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.887 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.26564: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.890 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.907 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.27007: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:24.963 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:24.978 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.26562: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.008 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.023 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.26920: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.073 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.087 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.26343: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.102 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.116 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.26897: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.167 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.181 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.25898: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.212 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.227 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.26343: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.263 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.277 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.25840: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.304 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.318 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.25898: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.351 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.366 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.25734: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.400 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.414 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.25896: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.448 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.462 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.25640: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.497 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.512 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.25894: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.538 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.552 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.25584: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.590 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.604 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.25879: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.630 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.645 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.25418: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.688 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.702 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.25818: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.733 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.748 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.25236: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.783 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.798 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.25734: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.829 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.843 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.25194: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.877 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.891 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.25584: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.924 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.938 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.24877: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:25.973 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:25.988 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.25492: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:26.019 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:26.033 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.24699: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:26.069 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:26.083 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.25071: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:26.113 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:26.127 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.24650: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:26.128 +08:00 | SUCCESS  | __main__:parse:273 - handle [3/4] | topic=`AI` subtopic=`Medical`
+2026-11-29 13:20:26.161 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:26.175 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.24877: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:26.249 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:26.263 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.24231: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:26.339 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:26.354 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.24005: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:26.430 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:26.445 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.23708: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:26.520 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:26.534 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.24980: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:26.616 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:26.630 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.22991: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:26.704 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:26.721 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.22973: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:26.798 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:26.813 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.22901: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:26.887 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:26.902 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.28104: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:26.986 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:27.001 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.22697: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:27.081 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:27.095 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.22612: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:27.173 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:27.189 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.22539: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:27.265 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:27.279 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.22515: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:27.356 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:27.370 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.23341: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:27.447 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:27.461 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.22268: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:27.548 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:27.562 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.22169: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:27.633 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:27.648 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.22148: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:27.722 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:27.737 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.22010: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:27.814 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:27.828 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.21808: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:27.902 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:27.917 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.21781: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:27.993 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:28.009 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.21562: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:28.097 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:28.112 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.21538: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:28.183 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:28.197 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.21529: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:28.277 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:28.292 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.21307: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:28.368 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:28.383 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.21306: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:28.459 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:28.473 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.21235: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:28.549 +08:00 | ERROR    | __main__:handle_html:120 - Expecting value: line 1 column 1 (char 0)
+2026-11-29 13:20:28.564 +08:00 | ERROR    | __main__:checkAndCreateFolder:80 - Translation failed for 2611.21232: SSLSocket.do_handshake() takes 1 positional argument but 2 were given
+2026-11-29 13:20:28.565 +08:00 | SUCCESS  | __main__:parse:273 - handle [4/4] | topic=`AI` subtopic=`Medical explainable AI`

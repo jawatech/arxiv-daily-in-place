@@ -2,6 +2,7 @@
 ### Medical explainable AI
 |Publish Date|Title|Authors|Homepage|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-16**|**TrialCopilot: An agentic AI system for target trial emulation using real-world data**|Jonas Schröder et.al.|[2612.27064v1](http://arxiv.org/abs/2612.27064v1)|null|
 |**2026-12-16**|**Towards a medical world model: architecture, roadmap and endgame**|Xiaofan Zhang et.al.|[2612.26808v1](http://arxiv.org/abs/2612.26808v1)|null|
 |**2026-12-16**|**Reassessing the value of explainable AI (XAI) in medicine: Current and future perspective**|Hugues Turbé et.al.|[2612.26658v1](http://arxiv.org/abs/2612.26658v1)|null|
 |**2026-12-16**|**Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation**|Vadim Liventsev et.al.|[2612.26529v1](http://arxiv.org/abs/2612.26529v1)|null|
@@ -101,9 +102,15 @@
 |**2026-12-07**|**DERM-Clu: A Diffusion-based Explainable Representation Model using Clustering for Skin Lesion Classification**|Suparshva Jain et.al.|[2612.10858v1](http://arxiv.org/abs/2612.10858v1)|null|
 |**2026-12-07**|**TRACE: Explaining Multi-Objective Reinforcement Learning Policies through Trajectory Clustering**|Aimilia Palaska et.al.|[2612.10778v1](http://arxiv.org/abs/2612.10778v1)|null|
 |**2026-12-07**|**Production-Scale Explainable AI: An Empirical Study of Cost, Stability, and Explanation Policies**|Öznur Alkan et.al.|[2612.10772v1](http://arxiv.org/abs/2612.10772v1)|null|
-|**2026-12-07**|**BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine**|Alejandro Lozano et.al.|[2612.10515v1](http://arxiv.org/abs/2612.10515v1)|null|
 
 #### Abstracts
+##### **TrialCopilot: An agentic AI system for target trial emulation using real-world data**
+2612.27064v1 by Jonas Schröder, Jonas Schweisthal, Philip Heesen, Martin Bendszus, Stefan Feuerriegel
+
+Real-world data offer substantial opportunities to generate evidence for clinical treatment decisions, particularly when randomized controlled trials (RCTs) are unavailable or infeasible. However, translating a clinical question into a rigorous target trial emulation (TTE) remains a complex and resource-intensive process, requiring careful decisions about study design, causal identification, and statistical analysis. Here, we introduce TrialCopilot, an agentic artificial intelligence (AI) system that automates the design and execution of TTEs given a specified treatment comparison and outcome of interest. TrialCopilot consists of seven specialized agents that translate established best practices for TTE into executable study protocols, while allowing investigators to review and revise individual decisions. All patient-level computations are performed locally to protect data privacy. We evaluated TrialCopilot in two clinical applications using data from the Surveillance, Epidemiology, and End Results (SEER) Program (N = 81,106). In osteosarcoma, TrialCopilot reconstructed a published treatment-sequencing study, with an estimated 4.53 percentage points (pp) higher five-year survival with chemotherapy before surgery (95% confidence interval [CI]: -4.27 to 10.94). In lung cancer, TrialCopilot designed a de novo TTE with an estimated 8.17 pp higher five-year mortality after segmentectomy than lobectomy (95% CI: 6.40 to 9.91). Both estimates were broadly consistent with published findings. Overall, TrialCopilot offers a path toward more rigorous, transparent, accessible, and scalable TTEs, with the potential to accelerate evidence generation for clinical decision-making.
+
+摘要：
+
 ##### **Towards a medical world model: architecture, roadmap and endgame**
 2612.26808v1 by Xiaofan Zhang, Hongsheng Li, Qi Dou, Xiangde Luo, Jingsheng Lin, Xiaolong Qi, Kang Li, Jiahong Dong, Xianqun Fan, Dimitris Metaxas, Guang Ning, Shaoting Zhang
 
@@ -798,14 +805,6 @@ Multi-Objective Reinforcement Learning supports sequential decision-making under
 2612.10772v1 by Öznur Alkan, Pierpaolo Dondio
 
 As machine-learning predictions enter operational workflows, explanations must meet constraints on latency, computational cost, and reliability. However, explainers are often compared mainly by explanation quality, leaving practitioners uncertain about the trade-offs of serving them. In this paper, we evaluate three model families and three post-hoc explainers, examining runtime cost, repeated-run stability, selective explanation policies, and concurrent requests. The results show that the lowest-latency method is also the least repeatable in our stability experiment, while more stable methods require greater computational effort. Selective policies reduce explanation coverage and total demand, but do not make individual explanations intrinsically faster. Explainers and invocation policies should therefore be assessed together against operational and accountability requirements.
-
-摘要：
-
-##### **BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine**
-2612.10515v1 by Alejandro Lozano, Jeya Maria Jose Valanarasu, Peniel Argaw, Timothy Ossowski, Cliff Wong, Naoto Usuyama, Maximilian Rokuss, Ryan D'Cunha, Akira Nishii, Brian Piening, Tristan Naumann, Serena Yeung-Levy, Carlo Bifulco, Hoifung Poon
-
-In this paper, we present BiomedEureka, a self-improving agentic AI framework that aims to turn population-scale real-world patient data from passive observations into an active discovery engine. The key idea is to leverage real-world clinical outcomes as verifiable rewards in reinforcement learning, enabling a large language model (LLM) to efficiently explore the exponentially large hypothesis space and discover clinically meaningful patient subgroups and candidate mechanisms of action. To evaluate the efficacy of BiomedEureka, we conducted a case study on oncology at Providence, a large health system with 51 hospitals and over 1,000 clinics across seven U.S. states, constructing 51 cancer type-treatment cohorts from more than 36,000 patients spanning 8 cancer types and 29 drugs. BiomedEureka explored multimodal patient data, including clinical records, laboratory values, tumor genomic sequencing, immunohistochemistry, HLA typing, and tumor-microenvironment features derived from H&E pathology slides, to identify statistically supported associations that stratify patients by survival outcomes.
-  Initialized with a standard open-weight language model, BiomedEureka uses self-improving reinforcement learning to discover more than twice as many such associations as frontier models like GPT-6.2 Astra. A literature search of more than 332 million scientific documents found no prior report for 82% of BiomedEureka's statistically supported associations. These include a TP53/PD-L1-defined subgroup associated with longer survival on nab-paclitaxel compared to solvent-based paclitaxel in lung cancer; a previously unrecognized SMAD4-TCF7L2 prognostic interaction in colorectal cancer that was not apparent from either marker alone; and a three-biomarker combination of low tumor mutational burden and absence of FGF3 and RECQL4 alterations associated with longer survival on ribociclib in breast cancer.
 
 摘要：
 

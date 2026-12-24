@@ -2,6 +2,9 @@
 ### Knowledge Graphs
 |Publish Date|Title|Authors|Homepage|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-23**|**Positional Inference for Stronger Attacks on Language Models**|Chia Wei Fong et.al.|[2612.39591v1](http://arxiv.org/abs/2612.39591v1)|null|
+|**2026-12-23**|**NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents**| NextDuplex Team et.al.|[2612.39541v1](http://arxiv.org/abs/2612.39541v1)|null|
+|**2026-12-23**|**Provably Unforgettable RL: Formal Guarantees for Mitigating Catastrophic Forgetting in Continual Reinforcement Learning**|Maksim Anisimov et.al.|[2612.39528v1](http://arxiv.org/abs/2612.39528v1)|null|
 |**2026-12-23**|**With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay**|Mattia Tamiazzo et.al.|[2612.39364v1](http://arxiv.org/abs/2612.39364v1)|null|
 |**2026-12-23**|**FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving**|YongShun Wang et.al.|[2612.39343v1](http://arxiv.org/abs/2612.39343v1)|null|
 |**2026-12-23**|**Evolvable Out-Of-Distribution Detection**|Haiyun Yao et.al.|[2612.39268v1](http://arxiv.org/abs/2612.39268v1)|null|
@@ -99,11 +102,29 @@
 |**2026-12-21**|**When Does the Prediction Goal Change the Next Intervention?**|Patrick Cooper et.al.|[2612.35324v1](http://arxiv.org/abs/2612.35324v1)|null|
 |**2026-12-21**|**Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task**|Daniel Palamarchuk et.al.|[2612.35319v2](http://arxiv.org/abs/2612.35319v2)|null|
 |**2026-12-21**|**SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs**|Mahmoud Al Ismail et.al.|[2612.35317v1](http://arxiv.org/abs/2612.35317v1)|null|
-|**2026-12-21**|**CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks**|Quinn Burke et.al.|[2612.35297v1](http://arxiv.org/abs/2612.35297v1)|null|
-|**2026-12-21**|**Persona as a Construct-Indexed Basis: A Conceptual Framework and a Scoping Review for the Interpretability and Safety of Large Language Models**|Kemal Akman et.al.|[2612.35118v1](http://arxiv.org/abs/2612.35118v1)|null|
-|**2026-12-21**|**STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations**|Emilio Vital Brazil et.al.|[2612.35090v1](http://arxiv.org/abs/2612.35090v1)|null|
 
 #### Abstracts
+##### **Positional Inference for Stronger Attacks on Language Models**
+2612.39591v1 by Chia Wei Fong, Matthew Wicker
+
+Optimization-based adversarial attacks on large language models (LLMs) perform coordinate descent over a fixed set of token positions. While seminal works focus exclusively on suffix-based attacks, recent studies suggest that inserting tokens into alternate positions (prefix and infix) can achieve higher attack success rates (ASR). Although methods that move beyond suffixes often improve ASR, their position selection usually relies on architecture-dependent heuristics. We cast position selection as Bayesian inference: intermediate optimizer evaluations that existing attacks discard serve as observations about which positions are worth attacking, and existing heuristics can be formulated as prior beliefs about impactful positions. Because the resulting posteriors are Gaussian, beliefs inferred from individual attacks can be merged in closed form, so computation spent attacking one model becomes a positional prior for attacking another. Across 12 LLMs ranging from 0.6B to 32B parameters, and despite the exploration cost of jointly inferring positions and optimizing tokens, our attack improves mean ASR by 14.0 percentage points over suffix-based GCG and 3.8 points over attention-guided SlotGCG, averaged over six judges. The inferred posteriors reveal that vulnerability concentrates at both ends of the prompt, reconciling conflicting reports that favor suffixes or prefixes, yet correlates only weakly with the attention signal current heuristics rely on. Positional knowledge also demonstrates transfer to black-box: a fixed allocation from posteriors merged across the other 11 models improves on transferred attention heuristics by 4.8 points and use of posterior inference achieves the same ASR as baselines with nearly a quarter of the queries. Our results suggest that where to attack is learnable, transferable, and enables an important form of adaptive attacks for language models.
+
+摘要：
+
+##### **NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents**
+2612.39541v1 by  NextDuplex Team, Zheqian Chen, Jiaqiang Hong, Zhicheng Huang, Xinghua Jiang, Yuanyang Jin, Dongsen Liu, Qing Sun, Sitao Tan, Chenye Wang, Zetian Wang, Xi Wu, Luyao Yin, Yue Yuan, Zheyu Zhang, Wangda Zhu
+
+Telephone customer-service agents operate over narrowband channels with background bystander speech, mid-utterance pauses, overlapping turns, and strict real-time latency budgets. Isolated module tests miss real-time cross-module interactions, while adaptive multi-turn simulations diverge once two agents respond differently, preventing matched turn-level comparisons. We present NextDuplex, a three-tier benchmark for Chinese contact-center voice agents. Tier P1 benchmarks nine standalone tasks spanning target-speaker voice activity detection (VAD), automatic speech recognition (ASR), causal stereo turn control, audio and reference-text knowledge-base (KB) retrieval, text-based tool calling, and post-call form extraction and disposition classification. Tier P2 uses 300 fixed-prefix, two-track audio probes across Pause & Turn-End, Overlap & Barge-In, and Tool & KB Grounding suites under a unified 1.5 s real-time telephony budget to compare live decisions under identical context. Tier P3 evaluates 120 multi-turn episodes (five domains x six archetypes x four controlled stress variants) in a three-view sandbox pairing an empirical caller simulator, a virtual user phone, and four-gate verification (State, Safety, Stream, and Speech gates) across cascaded (P1-P3), end-to-end speech (P2-P3), and specialized full-duplex voice agents. Across 30+ P1 models and 3,240 live P2/P3 trials, we release de-identified P1 splits and standardized, oracle-verified P2/P3 suites that expose the telephony latency-reliability-duplex trade-off.
+
+摘要：
+
+##### **Provably Unforgettable RL: Formal Guarantees for Mitigating Catastrophic Forgetting in Continual Reinforcement Learning**
+2612.39528v1 by Maksim Anisimov, Matthew Wicker, Francesco Belardinelli
+
+In continual reinforcement learning (CRL), it is often important to reduce the risk of losing the agent's previously acquired skills, commonly known as catastrophic forgetting. Most existing methods attempt to solve this problem with heuristics based on regularisation, replay or policy architecture. Instead, we propose a method which provides formal guarantees for catastrophic forgetting mitigation when training one shared policy without access to old-task data. We introduce Provably Unforgettable Reinforcement Learning (PURL), the first, to our knowledge, CRL approach that certifies the retained performance of RL policies while adapting to new tasks. Our method bridges together policy certification, model uncertainty and locally invariant domain framework. When compared to state-of-the-art methods, PURL achieves a competitive final average performance while exhibiting the lowest average forgetting, in addition to having a formal upper bound on how much the agent can forget.
+
+摘要：
+
 ##### **With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay**
 2612.39364v1 by Mattia Tamiazzo, Tommaso Danieli, Simone Milani
 
@@ -784,27 +805,6 @@ Understanding whether large language models (LLMs) reuse circuit components/mech
 2612.35317v1 by Mahmoud Al Ismail, Yangyang R. Xia
 
 Retrieval-augmented generation (RAG) extends the factual reach of speech language models (SpeechLLMs). Recent speech RAG systems search while the user is speaking but always wait for the result, adding latency even when the model could answer correctly from parametric knowledge. We propose SPAR, a framework that fine-tunes a streaming SpeechLLM for selective and proactive RAG. While the user is speaking, the model initiates retrieval as soon as the partial question is specific enough (proactive). It then drafts an answer and judges whether it can be trusted, waiting for the retrieved passages only when its own knowledge falls short (selective). On two spoken QA datasets, SPAR matches the accuracy of streaming baselines that always retrieve, proactively or at the end of the question, while answering 19-34% of questions without waiting for retrieval. With 3 s of added search latency, it lowers mean time to first token by up to 1.15 s.
-
-摘要：
-
-##### **CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks**
-2612.35297v1 by Quinn Burke, Antonio Mejia, Ang Chen, Deepak Bhaskaran, Yinfang Chen, Joey Dodds, Hui Guan, Xiaowei Li, Amber Liu, Xiang Liu, Jingjia Peng, Jayanth Srinivasa, Luyi Xing, Tianyin Xu, Daniel Yue Zhang
-
-AI agents excel at programming tasks, but whether they can perform DevOps engineering, a coding-adjacent task, remains unclear. We present CloudOpsBench, a benchmark of 45 cloud operations tasks ranging from decommissioning projects, securing access, migrating services, configuring resources and monitoring, to repairing failures. Each attempt runs against a high-fidelity AWS emulator and is programmatically graded on the final state of the environment, action safety, and cost. Our findings show that even the best agents are not yet capable DevOps engineers. Across ten models and six agent harnesses, the best configuration passes 61% of its attempts, most pass fewer than half, and 18% of the attempts that pass take an unsafe action. Of the failed attempts, at most 1.8% arose from missing knowledge of a service, while 84% surveyed only part of the environment and 95% claimed the task was complete, yet only 9% ran a final check that could have revealed the failure. Thus, the gap lies not in what agents know about the cloud, but in how they discover the environment and verify their work. We discuss the implications of this benchmark and release it in open source.
-
-摘要：
-
-##### **Persona as a Construct-Indexed Basis: A Conceptual Framework and a Scoping Review for the Interpretability and Safety of Large Language Models**
-2612.35118v1 by Kemal Akman, Vanessa Schwarz
-
-A persona denotes a context-dependent configuration of covarying behavioral dispositions. Internal persona representations can predict and influence behavior; whether they generalize better than alternative coordinates remains open. We examine which evidence supports or limits the construct-indexed basis (CIB) hypothesis: Do psychologically indexed coordinates generalize better outside their construction distribution than dimension-matched coordinates obtained by unsupervised decomposition of the same substrate? We combine a conceptual framework with a scoping review of English-language empirical reports on general-purpose language models from January 2022 to September 24, 2026: 917 records were screened, 390 full texts assessed, and 313 reports included; effects are not pooled. Two studies provide direct dimension-matched prediction comparisons. In cross-dataset transfer, one-dimensional deception comparisons yield positive descriptive contrasts relative to PCA. In checkpoint monitoring, trait coordinates lead PCA in pooled AUROC under tree-based readouts (0.989 versus 0.941 under random forest) and trail it under ridge regression (0.936 versus 0.957); at a fixed operating point the complete methods differ more strongly, and the pooled AUROC is almost entirely a comparison between training runs. Representation, readout, and aggregation jointly determine the observed comparative advantage. Constructs can supply target-relevant prior knowledge for transferable measurements; psychological origin has not yet been isolated as a cause. CIB remains a well-motivated, open comparative hypothesis. Matched semantic and target-supervised controls, together with separate reporting of ranking and operating point, make the competing explanations testable.
-
-摘要：
-
-##### **STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations**
-2612.35090v1 by Emilio Vital Brazil, Victor Y. Shirasuna, Eduardo Soares, Nathaniel Park, Dmitry Zubarev, Vidushi Sharma, Indra Priyadarsini, Renato Cerqueira
-
-Most chemical language models are trained on a single textual molecular representation using self-supervised learning over large unlabeled corpora. Relying on one representation may lose structural or semantic information captured by other formats and may limit generalization across molecular encodings. To address this, we incorporate multiple textual representations, including SMILES, SELFIES, molecular formula, IUPAC name, InChI, serialized polymer graph (SPG), and electrolyte formulations, in a unified vocabulary to harness the strengths of each format. We introduce STR-Bamba, a large encoder-decoder chemical foundation model based on the Bamba architecture, a hybrid of Transformer and Mamba-2 layers, designed to support multi-representational inputs. The model is pre-trained BERT-style on 588 million samples, a corpus of approximately 29 billion molecular tokens. It serves as a foundation for chemical language research, supporting molecular property prediction, classification, and translation between representations. Studies of the multimodal latent space indicate cross-representation alignment and show how different textual encodings of the same molecule converge toward a unified semantic representation. This shared space may give deeper insight into molecular structure, enhance generalization, and support a broad range of downstream applications. Code for training, fine-tuning, and inference is available at https://github.com/PUC-Behring-AI/materials/tree/main/models/str_bamba and model weights at https://huggingface.co/pbai/materials.str-bamba
 
 摘要：
 

@@ -2,6 +2,7 @@
 ### Medical explainable AI
 |Publish Date|Title|Authors|Homepage|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-23**|**Recovering identifiable principal eigenvectors: sparsity, regularized autoencoders, and independent principal component analysis (part I: linear perspective)**|Fahdi Kanavati et.al.|[2612.39595v1](http://arxiv.org/abs/2612.39595v1)|null|
 |**2026-12-23**|**MV-JEPA: A World Model for Planning across Observation Conditions**|Kaibo Xiang et.al.|[2612.39254v1](http://arxiv.org/abs/2612.39254v1)|null|
 |**2026-12-23**|**Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?**|Nicholas Chen et.al.|[2612.39205v1](http://arxiv.org/abs/2612.39205v1)|null|
 |**2026-12-23**|**The wearable as part of the N-of-1 trial: measurement error, feedback and the role of agentic artificial intelligence**|Miguel Baidal et.al.|[2612.39165v1](http://arxiv.org/abs/2612.39165v1)|null|
@@ -101,9 +102,15 @@
 |**2026-12-14**|**Importance is not influence: separating what matters from what is favourable in explainable AI**|Kary Främling et.al.|[2612.21883v1](http://arxiv.org/abs/2612.21883v1)|null|
 |**2026-12-14**|**PhaseFormer+: A Unified Phase-Aligned View of Periodicity and Trend for Efficient Time-Series Forecasting**|Yiming Niu et.al.|[2612.21699v1](http://arxiv.org/abs/2612.21699v1)|null|
 |**2026-12-14**|**Semantic Representations Across Imagery Conditions in EEG Decoding**|Eunyeong Ko et.al.|[2612.21583v1](http://arxiv.org/abs/2612.21583v1)|null|
-|**2026-12-14**|**When Stable Explanations Disagree: Disentangling Within-Model an Cross-Model Shap Feature Ranking Stability in Tabular Classification**|Nur Wahyu Hidayat et.al.|[2612.21520v1](http://arxiv.org/abs/2612.21520v1)|null|
 
 #### Abstracts
+##### **Recovering identifiable principal eigenvectors: sparsity, regularized autoencoders, and independent principal component analysis (part I: linear perspective)**
+2612.39595v1 by Fahdi Kanavati, Lucy Katsnith
+
+Principal component analysis (PCA) is intrinsically connected to linear autoencoders. This connection does not disappear when autoencoders are regularized. In this manuscript, we present a view for understanding regularized autoencoders, including sparse autoencoders, through PCA. This begins with understanding when linear PCA fails to be identifiable. Linear PCA recovers orthonormal principal eigenvectors of the covariance matrix by successively maximizing projected variance, resulting in uncorrelated components. However, when two or more components have equal (or nearly equal) variances, their corresponding eigenvectors are theoretically (and practically) unidentifiable. This identifiability failure stems from linear PCA maximizing statistical independence only up to second order. Dropping this second-order restriction, to seek orthonormal principal eigenvectors that maximize statistical independence, improves identifiability and yields a hybrid of linear PCA and independent component analysis (ICA), which we call independent PCA. Independent PCA explains the underlying mechanism of a class of regularized autoencoders, including sparse autoencoders. Following detailed, illustrated preliminaries on identifiability, PCA, ICA, and autoencoders, we show how and when tied and untied regularized autoencoders perform independent PCA: characterizing their solutions under Gaussian, sub-Gaussian, and super-Gaussian (sparse) source priors, determining identifiability conditions, showing what occurs with misspecified priors, and, from stationary-point analyses, deriving analytical upper bounds on regularization strength, which help determine suitable values to avoid dead features. Experiments confirm the proposed view. Independent PCA reframes regularized autoencoders, including sparse autoencoders, around a fundamental, structure-revealing concept: eigenvectors.
+
+摘要：
+
 ##### **MV-JEPA: A World Model for Planning across Observation Conditions**
 2612.39254v1 by Kaibo Xiang, Qingfeng Liu
 
@@ -801,13 +808,6 @@ Recent advances in efficient time series forecasting have largely relied on expl
 2612.21583v1 by Eunyeong Ko, Ha-Na Jo, Jung-Sun Lee
 
 Semantic decoding from electroencephalogram often assumes a fixed internal expression for each target, although the same communicative intent arises under different imagery conditions. We propose a multi-imagery paradigm in which identical semantic targets are expressed through word, sentence, and visual imagery alongside a rest state in 20 healthy participants. Signal analysis shows spectral and spatial variability specific to each participant and a weak positive correspondence of semantic target contrasts across imagery conditions. The imagery condition explains more signal variance than the semantic target. We further propose a decoder that combines fixed filter banks with a dual dilated block and evaluate cross-imagery decoding, in which the test imagery condition is unseen during training. After Holm correction, the proposed decoder exceeds chance level in all six directed imagery pairs, and seven baseline architectures also exceed chance level in most directions. Cross-imagery accuracy remains below the accuracy within the same imagery condition, which indicates partial transfer. In multi-imagery decoding, which pools all imagery conditions, the proposed decoder achieves the highest accuracy among the compared models. These findings suggest that information related to semantic targets partly carries over to imagery conditions unseen during training.
-
-摘要：
-
-##### **When Stable Explanations Disagree: Disentangling Within-Model an Cross-Model Shap Feature Ranking Stability in Tabular Classification**
-2612.21520v1 by Nur Wahyu Hidayat, Mursalim Mursalim, Ali Adil Qureshi, Umar Ghoni, Imam Fadli, Yuniarti Lestari, Fitri Ayuning Tyas, Nazmi Maulana Hawari
-
-SHAP feature rankings are widely used to explain machine learning models, but their stability is usually assessed within a single model, and it is unclear whether a reproducible ranking also agrees with the ranking of another model trained on the same data. This study examines whether within-model reproducibility of global SHAP rankings implies cross-model agreement and which pipeline components drive the difference. XGBoost and Logistic Regression (LR) were trained on the UCI Adult dataset (48,842 records; group-aware split into 39,074 training and 9,768 test observations) over 30 bootstrap resamples of the training data, with SHAP values computed for 1,000 evaluation observations against 200 background observations and aggregated to 14 original variables. Agreement was measured with Spearman, Kendall tau-b, and Top-k Jaccard, within-cross differences were tested on 15 independent units, and a one-factor-at-a-time ablation varied six pipeline components. Rankings were highly reproducible within XGBoost (Spearman 0.990) and LR (0.980), whereas XGBoost-LR agreement was lower (0.845; paired difference -0.140, 95% CI -0.145 to -0.135). Age showed the largest rank displacement: XGBoost ranked it second, whereas LR placed it at an average rank of 6.9. Apart from the aggregation estimand and LR preprocessing, no ablated component closed the gap (cross-model Spearman 0.820 to 0.881). Reproducible SHAP rankings within a model therefore do not imply agreement between models, and global rankings should be reported together with the model, preprocessing, and aggregation rule that produced them.
 
 摘要：
 

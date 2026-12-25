@@ -2,6 +2,8 @@
 ### Medical explainable AI
 |Publish Date|Title|Authors|Homepage|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-24**|**Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning**|Abdelrahman Elsayed et.al.|[2612.41432v1](http://arxiv.org/abs/2612.41432v1)|null|
+|**2026-12-24**|**At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases**|Mika Littor et.al.|[2612.41423v1](http://arxiv.org/abs/2612.41423v1)|null|
 |**2026-12-24**|**DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support**|Tyler Morris et.al.|[2612.41344v1](http://arxiv.org/abs/2612.41344v1)|null|
 |**2026-12-24**|**Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents**|Suyang Xi et.al.|[2612.41292v1](http://arxiv.org/abs/2612.41292v1)|null|
 |**2026-12-24**|**Explaining Large Entities in Entity Matching**|Muhammed Abdul Majeed Ameen et.al.|[2612.41038v1](http://arxiv.org/abs/2612.41038v1)|null|
@@ -100,10 +102,22 @@
 |**2026-12-15**|**Action as anchor: Constructing global structure through closed loops from the inside-out**|Siyi Lyu et.al.|[2612.24276v1](http://arxiv.org/abs/2612.24276v1)|null|
 |**2026-12-15**|**From mentoring to co-creation: research visions for trustworthy data \&amp; AI pipelines from the ADBIS 2025 doctoral consortium school**|Luis Filipe Campos Cardoso et.al.|[2612.24091v1](http://arxiv.org/abs/2612.24091v1)|null|
 |**2026-12-15**|**Enhancing Trust in Automated Banking: An Explainable Deep Learning Approach to Forged Cheque Signature Verification**|Gopinath Behera et.al.|[2612.23970v1](http://arxiv.org/abs/2612.23970v1)|null|
-|**2026-12-15**|**A multi-sequence MRI foundation model for rectal cancer assessment**|Jia Yu et.al.|[2612.23765v1](http://arxiv.org/abs/2612.23765v1)|null|
-|**2026-12-15**|**SMF-Bench: Measuring and Closing the Knowledge Gaps of Large Language Models in Sheet Metal Forming**|Zahra Sadeghi et.al.|[2612.23759v1](http://arxiv.org/abs/2612.23759v1)|null|
 
 #### Abstracts
+##### **Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning**
+2612.41432v1 by Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, Salman Khan
+
+Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.
+
+摘要：
+
+##### **At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases**
+2612.41423v1 by Mika Littor, Aakanksha Naik, Eric Horvitz, Tom Hope
+
+Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and authors' insights. Because retrospective reports mix visits and hindsight, we develop Case2EHR, a pipeline with verified corrections to limit temporal leakage and misattribution. We introduce insight generation, a single-case discovery task testing whether LLMs, given only one hospital record and no cues, identify what is unusual and state implications, hypotheses, and research questions. We evaluate 15 LLMs on admission-time outcome prediction and insight generation using post-cutoff reports. GPT-6.3 Astra reaches only 16.7-20.4% precision on sepsis and acute organ failure, and models miss most authors' insights, especially on mechanisms and research questions. Fine-tuning open LLMs improves prediction and beats zero-shot prompting on acute organ failure. We hope our work will help turn reported anomalies into a continually updated library for training and evaluating AI at the edge of medical understanding.
+
+摘要：
+
 ##### **DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support**
 2612.41344v1 by Tyler Morris, Carter Whitworth, Jennifer Martindale-Adams, Linda O. Nichols, Sharon Bowland, Yunhe Feng, Xiaopeng Zhao, Wenjun Zhou
 
@@ -794,20 +808,6 @@ This paper reports on the ADBIS 2025 Doctoral Consortium School (DCS), a mentor-
 2612.23970v1 by Gopinath Behera, Vadlamani Ravi
 
 Signature verification on cheques is still central to how banks confirm a transaction is legitimate. Despite the rise of digital payments, cheques remain common, especially among corporate and institutional users. Manual verification is slow, depends on the reviewer's judgment, and doesn't hold up when banks process large volumes daily. An automated system that produces consistent, explainable decisions would help. This paper presents a two-stage framework for cheque signature verification: detection, then verification. The detection stage uses a YOLO-based object detector trained to locate cheque components (signature, date, payee, legal amount, courtesy amount). One risk with this setup is positional bias: the model learns where a field usually appears instead of what it looks like. To prevent that, we trained on ten cheque layouts with fields in different positions, forcing the model to learn each component's visual and semantic features rather than its typical location. Once a signature is detected, we crop it, convert it to RGB, resize it while preserving aspect ratio, and normalise it using ImageNet statistics. A fine-tuned ResNet50 then classifies it as genuine or forged in a writer-dependent setup. We also apply XAI methods so decisions come with a visual explanation instead of a black-box output.
-
-摘要：
-
-##### **A multi-sequence MRI foundation model for rectal cancer assessment**
-2612.23765v1 by Jia Yu, Qiong Ma, Liheng Liu, Danqi Sun, Jie Yuan, Jihong Sun, Fu Shen, Feng Feng, Tingdan Hu, Dandan Li, Ruiting Li, Rui Chen, Yiqun Sun, Shuo Wang, Tong Tong
-
-Rectal magnetic resonance imaging (MRI) guides rectal cancer management, yet qualitative interpretation suffers from inter-observer variability, while existing models remain task-specific or lack staging specificity. Here we present RectalFM, a disease-focused vision--language foundation model pretrained on 21,626 routine rectal MRI examinations and reports using hierarchical multi-sequence aggregation, multimodal supervision and random sequence dropout. Across 1,646 patients spanning internal, six external and prospective cohorts, frozen RectalFM outperformed generalist foundation models and fine-tuned vision transformers on 13 tumour-characterization tasks, achieving macro-averaged AUROCs of 0.775 internally, 0.713 externally and 0.804 prospectively. The same representations improved post-treatment complete response prediction alongside clinical covariates (AUROC, 0.740), enabled recurrence-risk stratification from pretreatment MRI and increased mean pathological staging accuracy across six radiologists from 75.1% to 82.5%. With 5% of training labels, frozen RectalFM outperformed all full-data comparators in mean classification AUROC, while sequence dropout reduced AUROC loss from isolated absence of diffusion-weighted imaging by 75.6%. Together, these findings establish disease-focused pretraining on routine clinical archives as a practical path towards generalizable medical imaging AI.
-
-摘要：
-
-##### **SMF-Bench: Measuring and Closing the Knowledge Gaps of Large Language Models in Sheet Metal Forming**
-2612.23759v1 by Zahra Sadeghi, Danish Tiro Galebotswe, Naichen Shi, Jian Cao, Ping Guo
-
-Large language models (LLMs) are increasingly asked for the domain knowledge that manufacturing process planning requires, yet how much of this knowledge they hold, and how reliably they apply it, has not been measured. We address this question for sheet metal forming, where a wrong blank size, number of draws or die radius leads to torn parts and damaged tools. We introduce SMF-Bench, the first LLM knowledge benchmark for sheet metal forming, with 2,839 questions that are each traced to a page of their source, and use it to assess ten proprietary and open-weight LLMs. The models recall facts well but are much less reliable when they explain a mechanism or judge a process choice. Their reliability improves substantially when the relevant documents are supplied with the question, which also allows locally run open-weight models to approach proprietary ones. Benchmark scores predict performance on process-planning tasks, and the pattern of failures shows where knowledge is missing. The benchmark thus allows an LLM to be assessed and improved before the model is trusted with knowledge-intensive forming decisions.
 
 摘要：
 

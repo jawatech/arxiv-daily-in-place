@@ -2,6 +2,7 @@
 ### Knowledge Graphs
 |Publish Date|Title|Authors|Homepage|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-24**|**At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases**|Mika Littor et.al.|[2612.41423v1](http://arxiv.org/abs/2612.41423v1)|null|
 |**2026-12-24**|**Evolving Agent Expertise from Conversational Feedback**|Changyue Wang et.al.|[2612.41207v1](http://arxiv.org/abs/2612.41207v1)|null|
 |**2026-12-24**|**Exploring Argumentative Knowledge in LLMs through Large-Scale Materialization**|Martin Diller et.al.|[2612.41160v1](http://arxiv.org/abs/2612.41160v1)|null|
 |**2026-12-24**|**FactorLLM1.0 Technical Report**|Yuehan Jin et.al.|[2612.41077v1](http://arxiv.org/abs/2612.41077v1)|null|
@@ -101,9 +102,15 @@
 |**2026-12-22**|**Know-Surgery: An Agent-Ready Workbench for Knowledge Injection, Editing, and Unlearning in LLMs and VLMs**|Mingxuan Liu et.al.|[2612.36849v1](http://arxiv.org/abs/2612.36849v1)|null|
 |**2026-12-22**|**When Geographic Priors Become Bias: Causal Steering in Remote-Sensing VLMs**|Roie Kazoom et.al.|[2612.36839v1](http://arxiv.org/abs/2612.36839v1)|null|
 |**2026-12-22**|**Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers**|Yu Wang et.al.|[2612.36815v1](http://arxiv.org/abs/2612.36815v1)|null|
-|**2026-12-22**|**PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation**|Zheng Zhang et.al.|[2612.40781v1](http://arxiv.org/abs/2612.40781v1)|null|
 
 #### Abstracts
+##### **At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases**
+2612.41423v1 by Mika Littor, Aakanksha Naik, Eric Horvitz, Tom Hope
+
+Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and authors' insights. Because retrospective reports mix visits and hindsight, we develop Case2EHR, a pipeline with verified corrections to limit temporal leakage and misattribution. We introduce insight generation, a single-case discovery task testing whether LLMs, given only one hospital record and no cues, identify what is unusual and state implications, hypotheses, and research questions. We evaluate 15 LLMs on admission-time outcome prediction and insight generation using post-cutoff reports. GPT-6.3 Astra reaches only 16.7-20.4% precision on sepsis and acute organ failure, and models miss most authors' insights, especially on mechanisms and research questions. Fine-tuning open LLMs improves prediction and beats zero-shot prompting on acute organ failure. We hope our work will help turn reported anomalies into a continually updated library for training and evaluating AI at the edge of medical understanding.
+
+摘要：
+
 ##### **Evolving Agent Expertise from Conversational Feedback**
 2612.41207v1 by Changyue Wang, Runzhong Qiao, Qingyao Ai, Mo Yu, Blaze Chen, Weihang Su, Min Zhang, Yiqun Liu
 
@@ -798,13 +805,6 @@ Geographic context can be a useful prior in remote sensing, but it becomes probl
 2612.36815v1 by Yu Wang, Bowen Qin, Xinle Wu, Yao Lu, Jiaheng Lu
 
 Long-running AI agents and large language model (LLM) based systems require persistent, evolving memory that spans sessions and interactions over time. This tutorial proposes and reviews the current long-term memory systems as a workload for multiple database systems (i.e. polyglot persistence systems). In particular, we propose to handle the storage and processing of long-term memories with five database paradigms, including knowledge graph databases, multi-model databases, spatiotemporal databases, probabilistic databases, and streaming databases. There are six tasks for long-term memory management, including consolidation, indexing, updating, compression, forgetting and retrieval. We discuss how to solve these six challenges of long-term memory with the five database systems. This tutorial will demonstrate two systems to show how to develop a polyglot database system to implement long-term memory. The tutorial targets researchers and practitioners who are interested in the synergy between AI agent memory and data management.
-
-摘要：
-
-##### **PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation**
-2612.40781v1 by Zheng Zhang, Qi Chai, Yibo Gu, Yezhang Huang, Lu Yang, Zixun Sun, Hao Wang
-
-Large language model (LLM) agents have shown strong potential in automated game creation. However, existing methods mostly rely on prompt-driven multi-agent pipelines with frozen visual perception and fixed review orders, or static policies trained only before deployment. On an unseen game, even frontier coding loops struggle to locate brief visual bugs in long playtest videos without burning massive token budgets, and often break working features during blind multi-round repair. To overcome these limitations, we present PlayForge, an online test-time training framework for end-to-end game creation across 2D and 3D environments. Starting from a play-guided initial build, PlayRoute performs online MoE router training on a lightweight 3B-active local selector, updating only 0.06% gating weights from agent inspection traces to extract diagnostic frames. ReWire then performs replay-rewarded topology optimization over a learnable attributed review graph, adapting modality connections, preservation directives, and local Python tools without feature regression. Extensive experiments across GameCraft-Bench, retrieval logs, multiple LLM backbones, and 3D tasks with GPT-6.2-Astra show that PlayForge surpasses multi-round unguided coding baselines within a single verification pass while cutting acceptance verification tokens by 27.5% and multimodal verification traffic by 20.3%.
 
 摘要：
 

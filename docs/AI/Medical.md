@@ -2,6 +2,7 @@
 ### Medical
 |Publish Date|Title|Authors|Homepage|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-24**|**At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases**|Mika Littor et.al.|[2612.41423v1](http://arxiv.org/abs/2612.41423v1)|null|
 |**2026-12-24**|**DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support**|Tyler Morris et.al.|[2612.41344v1](http://arxiv.org/abs/2612.41344v1)|null|
 |**2026-12-24**|**Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents**|Suyang Xi et.al.|[2612.41292v1](http://arxiv.org/abs/2612.41292v1)|null|
 |**2026-12-24**|**Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints**|Udvas Das et.al.|[2612.41198v1](http://arxiv.org/abs/2612.41198v1)|null|
@@ -101,9 +102,15 @@
 |**2026-12-17**|**Assessing Cross-Cohort Generalization of Medical Foundation Models for MRI-based Alzheimer's Disease Classification**|Kaouther Mouheb et.al.|[2612.28298v1](http://arxiv.org/abs/2612.28298v1)|null|
 |**2026-12-17**|**DIALOG DeID: Role and Privacy Aware Transcription for Clinical Interviews Beyond WER**|Guilherme C. Oliveira et.al.|[2612.28286v1](http://arxiv.org/abs/2612.28286v1)|null|
 |**2026-12-17**|**Rule-based decision support for empiric antibiotic prescribing: a proof-of-concept study of explicit recommendation boundaries**|Francisco J. Gárate et.al.|[2612.28283v1](http://arxiv.org/abs/2612.28283v1)|null|
-|**2026-12-17**|**PLD-Tooth: Prior-Guided Latent Diffusion for 3D Tooth Reconstruction from Panoramic Radiograph and Crown**|Yaqian Liang et.al.|[2612.28237v1](http://arxiv.org/abs/2612.28237v1)|null|
 
 #### Abstracts
+##### **At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases**
+2612.41423v1 by Mika Littor, Aakanksha Naik, Eric Horvitz, Tom Hope
+
+Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and authors' insights. Because retrospective reports mix visits and hindsight, we develop Case2EHR, a pipeline with verified corrections to limit temporal leakage and misattribution. We introduce insight generation, a single-case discovery task testing whether LLMs, given only one hospital record and no cues, identify what is unusual and state implications, hypotheses, and research questions. We evaluate 15 LLMs on admission-time outcome prediction and insight generation using post-cutoff reports. GPT-6.3 Astra reaches only 16.7-20.4% precision on sepsis and acute organ failure, and models miss most authors' insights, especially on mechanisms and research questions. Fine-tuning open LLMs improves prediction and beats zero-shot prompting on acute organ failure. We hope our work will help turn reported anomalies into a continually updated library for training and evaluating AI at the edge of medical understanding.
+
+摘要：
+
 ##### **DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support**
 2612.41344v1 by Tyler Morris, Carter Whitworth, Jennifer Martindale-Adams, Linda O. Nichols, Sharon Bowland, Yunhe Feng, Xiaopeng Zhao, Wenjun Zhou
 
@@ -801,13 +808,6 @@ Clinical risk interviews depend on who said what and on meaning-critical cues su
 2612.28283v1 by Francisco J. Gárate, Paloma Chausa, Judit López Luque, Montserrat Sanmarti Vilamala, Araceli González-Cuevas, Alba Rivera Martínez, Joaquín López-Contreras, Simona Mihaella Iftimie, Alfredo Jover-Sáenz, Enrique J. Gómez, Vicens Díaz-Brito
 
 Translating antibiotic prescribing guidelines into automated decision support requires defining when recommendations should be issued or withheld. This study examined explicit recommendation boundaries for computational verification of prescribing policies before clinical implementation. A rule-based system with six guideline-informed policies and five antibiotics was developed for initial empiric treatment of adults with complicated urinary tract infection, including acute pyelonephritis. Thirty-six synthetic scenarios were evaluated across four configurations: a baseline allowing non-recommendation, forced recommendation and two alternative policies addressing concurrent risk of extended-spectrum beta-lactamase (ESBL)-producing organisms and Pseudomonas infection. We assessed recommendation coverage, concordance with predefined reference regimens and adherence to prescribing restrictions. The baseline recommended antibiotics in 27/36 scenarios (75.0%) and withheld recommendations in nine: five rule gaps, two predefined policy conflicts and two scope exclusions. Concordance was 25/27 (92.6%). Forced recommendation increased coverage to 36/36, with concordance of 29/34 evaluable cases (85.3%), but produced two out-of-scope recommendations. Both alternative policies increased coverage to 29/36 (80.6%), with concordance of 26/29 (89.7%), changing only the two targeted scenarios. No configuration recommended a carbapenem without the predefined ESBL risk factor. Explicit recommendation boundaries can support reproducible computational verification of prescribing policies. These findings are limited to a fixed synthetic verification suite with reference regimens that were not independently validated. Clinical appropriateness, safety and usefulness remain to be established.
-
-摘要：
-
-##### **PLD-Tooth: Prior-Guided Latent Diffusion for 3D Tooth Reconstruction from Panoramic Radiograph and Crown**
-2612.28237v1 by Yaqian Liang, Baidong Zhao, Shaofeng Wang, Hongxia Deng, Yanwen Guo
-
-Reconstructing accurate 3D tooth geometry from panoramic radiographs is clinically important yet highly challenging, as panoramic imaging provides ambiguous 2D projections with severe overlap and limited depth information. Existing methods typically learn a direct mapping from panoramic radiographs to 3D tooth shapes, making it difficult to recover anatomically plausible tooth geometries from such ambiguous observations. To address this challenge, we propose \textbf{PLD-Tooth}, a prior-guided latent diffusion framework for 3D tooth reconstruction conditioned on panoramic radiographs and 3D crown geometry. Specifically, a Point Transformer-based variational autoencoder is first trained to learn a compact latent space of complete tooth shapes. A conditional latent diffusion model is then optimized within the learned latent space to generate patient-specific tooth representations, thereby decoupling anatomical prior learning from conditional reconstruction. Two parallel cross-attention branches independently incorporate radiographic and crown features into the denoising process to guide the generation of a patient-specific tooth latent representation. The generated latent is subsequently decoded into the complete 3D tooth. Extensive experiments on a constructed single-tooth dataset and a clinical full-mouth dataset demonstrate that PLD-Tooth achieves the lowest Chamfer Distance and the best F1 and AUC scores, while producing more anatomically faithful tooth geometries.
 
 摘要：
 

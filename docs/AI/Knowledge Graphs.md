@@ -2,6 +2,8 @@
 ### Knowledge Graphs
 |Publish Date|Title|Authors|Homepage|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-29**|**Widening Mathematics: On the Two Foci of Mathematics in the Age of AI**|Raffaele Marco Carbone et.al.|[2612.47111v1](http://arxiv.org/abs/2612.47111v1)|null|
+|**2026-12-29**|**Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models**|Yu Geng et.al.|[2612.47103v1](http://arxiv.org/abs/2612.47103v1)|null|
 |**2026-12-29**|**Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation**|Dario Garigliotti et.al.|[2612.47078v1](http://arxiv.org/abs/2612.47078v1)|null|
 |**2026-12-29**|**Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization**|Yiyang Chen et.al.|[2612.46991v1](http://arxiv.org/abs/2612.46991v1)|null|
 |**2026-12-29**|**Self-improving AI successfully performs spine interventions**|Blanca Inigo et.al.|[2612.46970v1](http://arxiv.org/abs/2612.46970v1)|null|
@@ -100,10 +102,22 @@
 |**2026-12-26**|**Inheriting Generalizable Knowledge from LLMs to Diverse Vertical Tasks**|Chang Liu et.al.|[2612.42686v1](http://arxiv.org/abs/2612.42686v1)|null|
 |**2026-12-26**|**AgentMe: A Platform for Owner-in-the-Loop Agent-to-Agent Matching and Negotiation**|Kaikai An et.al.|[2612.42621v1](http://arxiv.org/abs/2612.42621v1)|null|
 |**2026-12-26**|**FARO: Detecting Errors in Written Medical Answers from a Language Model's Final-Token Activations**|Joe Logan et.al.|[2612.42585v1](http://arxiv.org/abs/2612.42585v1)|null|
-|**2026-12-26**|**LTX2.5-SVS: Toward Streaming Joint Singing and Video Generation**|Gaobin Yang et.al.|[2612.42539v1](http://arxiv.org/abs/2612.42539v1)|null|
-|**2026-12-26**|**MiniDots: A Minimalist Harness for Proactive and Personal Agents**|Fangzhou Xie et.al.|[2612.42491v1](http://arxiv.org/abs/2612.42491v1)|null|
 
 #### Abstracts
+##### **Widening Mathematics: On the Two Foci of Mathematics in the Age of AI**
+2612.47111v1 by Raffaele Marco Carbone, Marco D'Ambra
+
+It seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle reading the proofs and understanding them. Terence Tao describes this as a transition from scarcity to abundance of proofs. The ensuing debates - whether technical, institutional or epistemological - mostly seek new shared values and practices, while barely touching a prior unexpressed question: what mathematics is. We suggest thinking of mathematics as an ellipse with two foci. One focus, production, cares about expanding the corpus of formalized knowledge. Another focus, understanding, cares about appropriating and reinterpreting it for peers in mathematics or in other disciplines, for society and for the generations to come. We propose a brief historical summary to argue that, for centuries, the two foci coincided in practice: mathematics looked like a circle with the humans at its center. Mathematical formalism, developed at the beginning of the modern era to free the human mind from calculation, opened the way to separating the two foci, which nonetheless remained almost overlapped. AI pulls the foci clearly apart. Mathematics does not split into two disciplines: it can be described as one curve, with two visibly distinguished foci. More precisely, we argue that mathematical objects exist on the trajectory drawn by the two foci: their mode of being requires two distinct and equally legitimate kinds of work, each with its own felicity conditions.
+
+摘要：
+
+##### **Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models**
+2612.47103v1 by Yu Geng, Li Liu, William K. Cheung
+
+Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes. We investigate two innovative approaches to improving ADE extraction. The first uses biomedical knowledge graphs to guide model training through embedding space mapping. The second uses GPT to augment the training data and thereby distill knowledge from a large language model (LLM). Extensive experiments on the 2018 n2c2 dataset demonstrate that both approaches improve ADE detection while maintaining or improving model efficiency. Our findings suggest that integrating external knowledge and using LLMs for data augmentation can significantly improve both the accuracy and the memory efficiency of ADE extraction.
+
+摘要：
+
 ##### **Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation**
 2612.47078v1 by Dario Garigliotti, Bjarte Johansen, Jakob Vigerust Kallestad, Jan Arne Telle
 
@@ -788,20 +802,6 @@ Finding a collaborator, a supplier or a customer online takes hours of searching
 2612.42585v1 by Joe Logan, Alastair MacKinlay, Bassam Nuseibeh, Jonathan Claydon
 
 Language models state wrong medical answers as confidently as right ones, which leaves a reader little to go on. We show that a model's internal activity separates the two better than its outputs do. FARO (Final-token Activation Risk Output) reads the activations of one layer at the last token of a finished answer and returns the risk that the answer is wrong. It is a single weighted sum, trained only on whether past answers were right or wrong, and it adds microseconds to a response. In a single final test on 1,011 written answers to medical exam questions from Qwen2.5-7B-Instruct, FARO reaches an AUROC of 0.820, compared with 0.681 for the strongest baseline built from token probabilities (difference 0.139, 95 percent interval 0.100 to 0.178). On the 1,429 validation answers used for the detailed comparisons, the scores are 0.830 and 0.729, and the model's stated confidence scores 0.603. The advantage extends to confident errors, which are the hardest to notice. When the model gave the same answer in all ten samples, that answer was still wrong 49 percent of the time; on these cases FARO scores 0.804 and token probabilities 0.627. FARO's risk percentages stay close to observed error rates. Applied unchanged outside medicine, FARO scores 0.803 on science, where it keeps its full lead, and 0.876 on general knowledge, where it is level with token probabilities. Combined with a much larger model acting as judge, it raises that judge from 0.853 to 0.879. The evaluation covers short, automatically marked answers from one model. Within that scope, the results support reading a model's internal state as a fast and independent signal of error that complements existing checks.
-
-摘要：
-
-##### **LTX2.5-SVS: Toward Streaming Joint Singing and Video Generation**
-2612.42539v1 by Gaobin Yang, YingJie Sun, Zhihao Lai
-
-We present LTX2.5-SVS, to our knowledge the first model that jointly generates singing voice and video, and does so as a streaming generator. Our system is built from a bidirectional 22B audio-video diffusion foundation through a three-stage pipeline: (1) singing-voice synthesis (SVS) capability training on the bidirectional foundation, injecting lyric, melody, and singer-timbre conditioning; (2) block-causal adaptation, which converts the bidirectional model into a dual-stream, block-causal generator trained by teacher forcing with closed-loop error recycling; and (3) distribution-matching distillation (DMD) with self-forcing that compresses the block-causal generator to few denoising steps per block while preserving singing-driven lip sync. Trained on short (~5 s) clips, the block-causal generator produces minute- level audio-video, several times its training horizon, in a single autoregressive rollout. We evaluate the generated singing voice and video separately.
-
-摘要：
-
-##### **MiniDots: A Minimalist Harness for Proactive and Personal Agents**
-2612.42491v1 by Fangzhou Xie, Ziyang Zhou, Kun Wang, Moayad Aloqaily, Safa Otoum, Yan Feng, Hongyan Hao, Zhigang Zeng
-
-Personal LLM agents operate in dynamic multi-session workflows where user preferences and needs evolve and agents must proactively address unstated requirements. Existing personal-agent harnesses stack complex modules, yet still conflate storing memory with knowing when it applies and relegate proactivity to external triggers. We introduce MiniDots, a minimalist personal-agent harness in which a central orchestrator coordinates four lightweight specialists -- Memory, Invoke, Skill, and Working -- over a unified personal workspace. By integrating persistent user knowledge, reusable skills, and proactive consultation into live execution, MiniDots forms a compact ground-execute-verify-retain loop. Instantiated with GLM-5.2, MiniDots outperforms frontier-model baselines and established agent harnesses such as Hermes, OpenClaw, and OneDayAgent across AgentIF-OneDay, $π$-Bench, and VitaBench 2.0, delivering substantial gains on proactive personal assistance -- +11.0 points on AgentIF-OneDay's Latent Instruction Inference, +5.8/+5.3 (proactivity/completeness) on $π$-Bench and +5.4 on VitaBench 2.0 over the strongest same-backbone baselines -- while lying on the performance-efficiency Pareto frontier. The code is available at https://github.com/123xfz/minidots.
 
 摘要：
 

@@ -2,6 +2,8 @@
 ### Medical explainable AI
 |Publish Date|Title|Authors|Homepage|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-29**|**Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med**|Deepti Gupta et.al.|[2612.47157v1](http://arxiv.org/abs/2612.47157v1)|null|
+|**2026-12-29**|**Widening Mathematics: On the Two Foci of Mathematics in the Age of AI**|Raffaele Marco Carbone et.al.|[2612.47111v1](http://arxiv.org/abs/2612.47111v1)|null|
 |**2026-12-29**|**Hidden in the Picture: Can Agents Secretly Communicate Through Images?**|Rohit Saxena et.al.|[2612.46990v1](http://arxiv.org/abs/2612.46990v1)|null|
 |**2026-12-29**|**Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective**|Yexiang Liu et.al.|[2612.46804v1](http://arxiv.org/abs/2612.46804v1)|null|
 |**2026-12-29**|**A Deep Dive into Privileged Critics for Agentic RL**|Xintong Zhang et.al.|[2612.46772v1](http://arxiv.org/abs/2612.46772v1)|null|
@@ -100,10 +102,22 @@
 |**2026-12-18**|**Holding the Ground: Context-Grounded, Closed-Loop LLM Orchestration of Endpoint Security Through AI-Free Agents**|Daniel Kwaku Ntiamoah Addai et.al.|[2612.31458v1](http://arxiv.org/abs/2612.31458v1)|null|
 |**2026-12-18**|**Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression**|Patrik P. Süli et.al.|[2612.31030v1](http://arxiv.org/abs/2612.31030v1)|null|
 |**2026-12-18**|**Incoherent Feedback: Eliminating Massive Activations at Softmax Boundaries**|Peng Xu et.al.|[2612.31016v2](http://arxiv.org/abs/2612.31016v2)|null|
-|**2026-12-18**|**MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment**|Kai Tzu-iunn Ong et.al.|[2612.30989v2](http://arxiv.org/abs/2612.30989v2)|null|
-|**2026-12-18**|**Beyond AI for Software Engineering: When Agent Skills Leave the Codebase**|Matteo Vaccargiu et.al.|[2612.30917v1](http://arxiv.org/abs/2612.30917v1)|null|
 
 #### Abstracts
+##### **Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med**
+2612.47157v1 by Deepti Gupta, Lulu Xie, Akshay Mhatre, Noujoud Nader, Lavanya Elluria, Jia Zou
+
+Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, FedProx, FedNova, FedAdam, FedYogi, and FedAdagrad): a baseline combining independent unimodal encoders (DenseNet-121 and BioBERT) and a medical vision-language model (LLaVA-Med) for joint image-text encoding. Both pipelines use frozen encoders and federated training of lightweight classification heads, keeping patient data local. Experiments under subject-wise client partitions demonstrate that joint vision-language representations consistently outperform independent unimodal features across federated settings. FedAvg achieves the best performance with LLaVA-Med (98.53% micro F1, 97.63% macro F1, and 98.68% AUROC), while SCAFFOLD achieves the best baseline performance (94.15% micro F1, 90.20% macro F1, and 89.26% AUROC). These findings demonstrate the effectiveness of domain-specific joint vision-language representations for privacy-conscious, report-informed federated multilabel thoracic disease classification.
+
+摘要：
+
+##### **Widening Mathematics: On the Two Foci of Mathematics in the Age of AI**
+2612.47111v1 by Raffaele Marco Carbone, Marco D'Ambra
+
+It seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle reading the proofs and understanding them. Terence Tao describes this as a transition from scarcity to abundance of proofs. The ensuing debates - whether technical, institutional or epistemological - mostly seek new shared values and practices, while barely touching a prior unexpressed question: what mathematics is. We suggest thinking of mathematics as an ellipse with two foci. One focus, production, cares about expanding the corpus of formalized knowledge. Another focus, understanding, cares about appropriating and reinterpreting it for peers in mathematics or in other disciplines, for society and for the generations to come. We propose a brief historical summary to argue that, for centuries, the two foci coincided in practice: mathematics looked like a circle with the humans at its center. Mathematical formalism, developed at the beginning of the modern era to free the human mind from calculation, opened the way to separating the two foci, which nonetheless remained almost overlapped. AI pulls the foci clearly apart. Mathematics does not split into two disciplines: it can be described as one curve, with two visibly distinguished foci. More precisely, we argue that mathematical objects exist on the trajectory drawn by the two foci: their mode of being requires two distinct and equally legitimate kinds of work, each with its own felicity conditions.
+
+摘要：
+
 ##### **Hidden in the Picture: Can Agents Secretly Communicate Through Images?**
 2612.46990v1 by Rohit Saxena, Pasquale Minervini
 
@@ -794,20 +808,6 @@ Usually, finding a numerical relationship in tabular data means discovering the 
 2612.31016v2 by Peng Xu, Jiacheng Sun
 
 Muon preserves rotational symmetry across Transformer trunk weights, yet deep residual layers still concentrate activation energy onto one coordinate. Tracing these massive activations reveals a boundary mismatch where per-token normalization leaves a nonzero cross-token mean entering the LM head on AdamW. Calibrating skewed token frequencies under softmax loss drives a rank-1 common-mode gradient along this shared mean. Coordinate-wise AdamW concentrates this gradient onto individual axes faster than biases absorb and feeds spikes into deep layers. Because vocabulary calibration relies on this shared mean, zeroing it degrades language modeling. We instead introduce HadaSmooth, a fixed Hadamard rotation before the output head that extends symmetrically to tied embeddings, scatters return gradients uniformly across residual axes, and folds offline into weights. Up to 9B MoE pretraining, HadaSmooth cuts late-layer channel concentration by $54\times$ and lifts low-bit quantized accuracy by up to $8.5$ pp at zero inference cost. Pointwise shift invariance further explains why unrotated causal attention keys self-cancel common-mode gradients unlike rotary projections or Sigmoid routers, and yields foldable mean centering that eliminates Softmax MoE dead experts. We release code, evaluation scripts, and pretrained checkpoints at https://github.com/BellXP/IncoherentFeedback.
-
-摘要：
-
-##### **MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment**
-2612.30989v2 by Kai Tzu-iunn Ong, Juhyun Park, Eun Young Choi, Seung-won Hwang, Daye Nam, Jinyoung Yeo
-
-Large language models are increasingly deployed as collaborative partners in the clinical domain, supporting clinicians through interaction. Yet their evaluation often relies on MedQA-style benchmarks that assess LLM knowledge in non-interactive, standalone settings. This evaluation-deployment gap raises a question: does an LLM's standalone performance reflect its ability to support clinicians through interaction? Across 20 LLMs, we observe large performance drops in deployment-like interactions, even on cases that the LLMs can solve in standalone settings (e.g., Claude-Opus-5 exhibits an 11.4% drop in decision accuracy). This shows that standalone evaluation alone is not sufficient to anticipate LLMs' failures in deployment. To address deployment-time failures before deployment, we introduce MedCOBE, a simulation sandbox that evaluates LLMs via deployment-like clinician-AI interactions. MedCOBE quantifies LLMs' interaction behavior: ability to properly react to clinician input in interaction, while isolating failed behavior from knowledge limitations. The MedCOBE score correlates more strongly with collaboration outcomes than standalone accuracy does (rho = 0.820 vs. 0.409). Moreover, MedCOBE produces behavioral profiles that reveal each LLM's interaction tendencies associated with failed collaboration, i.e., frequent sycophancy towards incorrect clinician hypotheses or obstruction of correct ones. We further show that these profiles can enable targeted mitigation of collaboration failure at both model and system levels, establishing MedCOBE as both an evaluation design and an actionable insight for safer deployment in clinical contexts.
-
-摘要：
-
-##### **Beyond AI for Software Engineering: When Agent Skills Leave the Codebase**
-2612.30917v1 by Matteo Vaccargiu, Giuseppe Destefanis, Daniel Graziotin
-
-Generative AI reaches people as patients, clients, and citizens, and software agents extend what it does for them through skills: natural-language instruction files that tell an agent what to do and when. The skill format was designed for software engineering (SE) tasks and carries none of the review that SE applies to code, yet millions of skill files have appeared on GitHub, and which domains they serve is unknown. If skills encode procedures from medicine or law, the format has reached people who hand professional tasks to agents and who may not be able to check what a skill instructs. We select 253,002 skills from the GitSkills dataset with a domain-keyword filter, classify them into the OECD Fields of Research and Development with zero-shot large language model prompting validated against manual annotation, and compare how widely skills in each field are copied and how often they are revised. We find that (i) 40.8% of these keyword-selected skills target professional domains outside SE, led by the social sciences, followed by the humanities, medicine, and the natural sciences; (ii) these skills resemble SE skills in structure but, in most fields, are copied to more repositories and revised less often; and (iii) medical skills are the least revised of any field. Skills on GitHub thus carry procedures from professional domains in a format that records no domain review. The format and the practices that could govern it both belong to software engineering; the review must come from the professions.
 
 摘要：
 

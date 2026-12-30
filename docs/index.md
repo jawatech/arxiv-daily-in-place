@@ -1,5 +1,5 @@
 # arxiv-daily
- Automated deployment @ 2026-12-30 12:46:50 Asia/Taipei
+ Automated deployment @ 2026-12-31 02:59:55 Asia/Taipei
 > Welcome to contribute! Add your topics and keywords in [`topic.yml`](https://github.com/jawatech/arxiv-daily-in-place/blob/main/database/topic.yml).
 > You can also view historical data through the [storage](https://github.com/jawatech/arxiv-daily-in-place/blob/main/database/storage).
 
@@ -8,6 +8,8 @@
 ### Medical
 |Publish Date|Title|Authors|Homepage|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-29**|**Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med**|Deepti Gupta et.al.|[2612.47157v1](http://arxiv.org/abs/2612.47157v1)|null|
+|**2026-12-29**|**Widening Mathematics: On the Two Foci of Mathematics in the Age of AI**|Raffaele Marco Carbone et.al.|[2612.47111v1](http://arxiv.org/abs/2612.47111v1)|null|
 |**2026-12-29**|**Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization**|Yiyang Chen et.al.|[2612.46991v1](http://arxiv.org/abs/2612.46991v1)|null|
 |**2026-12-29**|**How Much of the Night Do You Need? Task-Specific Temporal Budgeting for Polysomnography Prediction with Foundation Models**|Boshra Khajehpiri et.al.|[2612.46860v1](http://arxiv.org/abs/2612.46860v1)|null|
 |**2026-12-29**|**Large language models reflect clinical relatedness and social stigma, not patient-perceived illness control**|Sangzin Ahn et.al.|[2612.46770v1](http://arxiv.org/abs/2612.46770v1)|null|
@@ -106,10 +108,22 @@
 |**2026-12-19**|**Single-Scan Brain-Age Outpaces Two-Scan Pace Models**|İlke Zülal İbicek et.al.|[2612.32095v1](http://arxiv.org/abs/2612.32095v1)|null|
 |**2026-12-19**|**MedBiasBench: Medical Question Benchmark for LLM Bias Estimation**|Maria-Ruxandra Gontescu et.al.|[2612.32087v1](http://arxiv.org/abs/2612.32087v1)|null|
 |**2026-12-19**|**Seeing Is Not Understanding: Where Vision-Language Models Fall Short in Surgical Video Analysis**|Krirk Nirunwiroj et.al.|[2612.32050v1](http://arxiv.org/abs/2612.32050v1)|null|
-|**2026-12-19**|**Causality-Guided Proactive Research Agents for Personalized Medication Recommendation**|Xiaoyan Zhao et.al.|[2612.32030v1](http://arxiv.org/abs/2612.32030v1)|null|
-|**2026-12-19**|**Abstain When Reasoning Runs Long: Token-Budget Gating and Its Harm-Dependent Limits in Medical Question Answering**|Vincenzo Venerito et.al.|[2612.31769v1](http://arxiv.org/abs/2612.31769v1)|null|
 
 #### Abstracts
+##### **Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med**
+2612.47157v1 by Deepti Gupta, Lulu Xie, Akshay Mhatre, Noujoud Nader, Lavanya Elluria, Jia Zou
+
+Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, FedProx, FedNova, FedAdam, FedYogi, and FedAdagrad): a baseline combining independent unimodal encoders (DenseNet-121 and BioBERT) and a medical vision-language model (LLaVA-Med) for joint image-text encoding. Both pipelines use frozen encoders and federated training of lightweight classification heads, keeping patient data local. Experiments under subject-wise client partitions demonstrate that joint vision-language representations consistently outperform independent unimodal features across federated settings. FedAvg achieves the best performance with LLaVA-Med (98.53% micro F1, 97.63% macro F1, and 98.68% AUROC), while SCAFFOLD achieves the best baseline performance (94.15% micro F1, 90.20% macro F1, and 89.26% AUROC). These findings demonstrate the effectiveness of domain-specific joint vision-language representations for privacy-conscious, report-informed federated multilabel thoracic disease classification.
+
+摘要：
+
+##### **Widening Mathematics: On the Two Foci of Mathematics in the Age of AI**
+2612.47111v1 by Raffaele Marco Carbone, Marco D'Ambra
+
+It seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle reading the proofs and understanding them. Terence Tao describes this as a transition from scarcity to abundance of proofs. The ensuing debates - whether technical, institutional or epistemological - mostly seek new shared values and practices, while barely touching a prior unexpressed question: what mathematics is. We suggest thinking of mathematics as an ellipse with two foci. One focus, production, cares about expanding the corpus of formalized knowledge. Another focus, understanding, cares about appropriating and reinterpreting it for peers in mathematics or in other disciplines, for society and for the generations to come. We propose a brief historical summary to argue that, for centuries, the two foci coincided in practice: mathematics looked like a circle with the humans at its center. Mathematical formalism, developed at the beginning of the modern era to free the human mind from calculation, opened the way to separating the two foci, which nonetheless remained almost overlapped. AI pulls the foci clearly apart. Mathematics does not split into two disciplines: it can be described as one curve, with two visibly distinguished foci. More precisely, we argue that mathematical objects exist on the trajectory drawn by the two foci: their mode of being requires two distinct and equally legitimate kinds of work, each with its own felicity conditions.
+
+摘要：
+
 ##### **Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization**
 2612.46991v1 by Yiyang Chen, Siyuan Du, Yanfeng Wang, Ya Zhang, Jiangchao Yao
 
@@ -803,24 +817,21 @@ Vision-language models (VLMs) are increasingly used to analyze medical images an
 
 摘要：
 
-##### **Causality-Guided Proactive Research Agents for Personalized Medication Recommendation**
-2612.32030v1 by Xiaoyan Zhao, Xiang Li, Zipeng Zhan, Chunyuan Zheng, Yang Zhang, Weihao Liu, Haoxuan Li, Tat-Seng Chua
-
-Medication recommendation aims to support accurate, safe, and personalized prescribing from electronic health records (EHRs). Existing retrieval-augmented methods retrieve external evidence based on semantic relevance rather than its utility for medication decisions. As a result, clinically relevant evidence is often insufficient to distinguish among competing medications or resolve patient-specific uncertainty, limiting personalized decision-making. We therefore reformulate the task as a proactive deep-research process and propose MedDR, which plans patient-specific research objectives, iteratively acquires decision-oriented evidence, and generates evidence-grounded recommendations under drug-drug interaction (DDI) constraints. To train effective evidence acquisition, we introduce a necessity- and sufficiency-guided step-wise reward that measures the counterfactual contribution of each research step to the final medication decision and optimizes the research process with GRPO. Experiments on MIMIC-III and MIMIC-IV across four representative base recommenders demonstrate that MedDR consistently improves recommendation quality, maintains competitive medication safety, and produces evidence-grounded recommendations for personalized medication decisions. Our code is available at https://github.com/lixiang-222/MedDR.
-
-摘要：
-
-##### **Abstain When Reasoning Runs Long: Token-Budget Gating and Its Harm-Dependent Limits in Medical Question Answering**
-2612.31769v1 by Vincenzo Venerito, Giuseppe Lopalco, Sergio Del Vescovo, Sabina Tangaro, Florenzo Iannone
-
-Reasoning language models frequently overcommit to wrong answers and spend more reasoning tokens before errors than before correct responses. We evaluated a serving-time gate that monitors token IDs mid-stream and abstains once reasoning exceeds a fixed budget across two open-weight architectures (DeepSeek-V4.1-Flash-1214 on vLLM; Qwen4-35B-A3B on Basalt) and 1,100 unique items spanning factual recall (AA-Omniscience, SimpleQA-Verified) and deterministic medical exams (MedQA-USMLE, MedXpertQA). On a prespecified 400-item Qwen4 MedXpertQA cohort, a 400-token gate raised selective accuracy from 45.4% to 57.3% (39.2% coverage) while cutting tokens by 80.2% and wall time by 76.7%. At the prespecified 2:1 error penalty (lambda=2), abstention outperformed forced answering at the identical budget by +44.75 utility points (+14.75 at lambda=1) and coverage-matched random abstention by +14.09 points (+9.40 at lambda=1; all p<0.001). An exploratory understanding vs. reasoning gap did not replicate (Delta AUROC=+0.024, p=0.681), and discrimination fell from factual recall (AUROC 0.76-0.87) to specialist boards (0.62-0.63). Decision-theoretic analysis defined the open harm-ratio window where gating beats both unrestricted answering and universal abstention: at lambda=2, universal abstention (0.0) beat even the best standalone specialist wall (-11.0 on both models; significant on Qwen4), while tight gating reduced utility on saturated MedQA (96.5% baseline). Reasoning length is a cheap abstention signal, but its clinical value is bounded by task difficulty and harm ratio.
-
-摘要：
-
 
 ### LLM
 |Publish Date|Title|Authors|Homepage|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-29**|**Bridging Perceptual and Analytic Dynamics via Function Alignment**|Yuxuan Wu et.al.|[2612.47187v1](http://arxiv.org/abs/2612.47187v1)|null|
+|**2026-12-29**|**WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations**|Suhwan Choi et.al.|[2612.47164v1](http://arxiv.org/abs/2612.47164v1)|null|
+|**2026-12-29**|**Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med**|Deepti Gupta et.al.|[2612.47157v1](http://arxiv.org/abs/2612.47157v1)|null|
+|**2026-12-29**|**Trojan Workers in Decentralized LLM Inference**|Niccolò Ronchetti et.al.|[2612.47153v1](http://arxiv.org/abs/2612.47153v1)|null|
+|**2026-12-29**|**PixelWorld: Physically Consistent Video Generation with Pixel Programming**|Siyuan Ma et.al.|[2612.47147v1](http://arxiv.org/abs/2612.47147v1)|null|
+|**2026-12-29**|**Grounding Video Understanding in 4D Motion Evidence**|Xuejun Zhang et.al.|[2612.47136v1](http://arxiv.org/abs/2612.47136v1)|null|
+|**2026-12-29**|**Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models**|Akshit Srivastava et.al.|[2612.47121v1](http://arxiv.org/abs/2612.47121v1)|null|
+|**2026-12-29**|**Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems**|Hamid Saeedi et.al.|[2612.47113v1](http://arxiv.org/abs/2612.47113v1)|null|
+|**2026-12-29**|**Widening Mathematics: On the Two Foci of Mathematics in the Age of AI**|Raffaele Marco Carbone et.al.|[2612.47111v1](http://arxiv.org/abs/2612.47111v1)|null|
+|**2026-12-29**|**EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots**|Xiangru Jian et.al.|[2612.47105v1](http://arxiv.org/abs/2612.47105v1)|null|
+|**2026-12-29**|**Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models**|Yu Geng et.al.|[2612.47103v1](http://arxiv.org/abs/2612.47103v1)|null|
 |**2026-12-29**|**Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture**|Zida Liang et.al.|[2612.47086v1](http://arxiv.org/abs/2612.47086v1)|null|
 |**2026-12-29**|**False Witnesses: When Irrelevant Facts Change Transformer Answers**|Xianquan Yan et.al.|[2612.47085v1](http://arxiv.org/abs/2612.47085v1)|null|
 |**2026-12-29**|**Rethinking Evaluation Awareness in LLMs: What are we Measuring?**|Darpan Aswal et.al.|[2612.47083v1](http://arxiv.org/abs/2612.47083v1)|null|
@@ -910,19 +921,85 @@ Reasoning language models frequently overcommit to wrong answers and spend more 
 |**2026-12-29**|**Steering or Storing? Hijacking Latent Thoughts to Test How We Interpret Them**|Matan Ashuach et.al.|[2612.46372v1](http://arxiv.org/abs/2612.46372v1)|null|
 |**2026-12-29**|**Clarify Before You Edit: Resolving Ambiguity in Intent-Aligned Image Editing**|Anya Ji et.al.|[2612.46362v1](http://arxiv.org/abs/2612.46362v1)|null|
 |**2026-12-29**|**PatentSim: Improving Global Prior-Art Retrieval with Citation-Informed Embeddings**|Sebastian Erhardt et.al.|[2612.46361v1](http://arxiv.org/abs/2612.46361v1)|null|
-|**2026-12-29**|**More Information Can Worsen Alignment in Spectral JEPAs**|Bashar Elnashef et.al.|[2612.46358v1](http://arxiv.org/abs/2612.46358v1)|null|
-|**2026-12-29**|**Demystifying Maximum Attention-Logit Dynamics in Muon Training**|Tianyu Ruan et.al.|[2612.46356v1](http://arxiv.org/abs/2612.46356v1)|null|
-|**2026-12-29**|**Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation**|Kofoworola David-Okesola et.al.|[2612.46346v1](http://arxiv.org/abs/2612.46346v1)|null|
-|**2026-12-29**|**BanglaGram: A Large-Scale Machine-Checked Resource for Bengali Grammar in Lean 4**|Mohd. Ruhul Ameen et.al.|[2612.46343v1](http://arxiv.org/abs/2612.46343v1)|null|
-|**2026-12-29**|**What Models Leave Behind: Building Richer CoT Traces from Answers and Actions**|Qi Wang et.al.|[2612.46337v1](http://arxiv.org/abs/2612.46337v1)|null|
-|**2026-12-29**|**NAJD: A Parameter-Efficient End-to-End Speech-to-Speech Assistant for Gulf Arabic with a Focus on Najdi**|Jumana Alsubhi et.al.|[2612.46332v1](http://arxiv.org/abs/2612.46332v1)|null|
-|**2026-12-29**|**ST-BiT: Spatio-Temporal Bipartite Transformer Network for Interaction-Preserving EEG-Based Dementia Subtyping**|Siddhant Ujjain et.al.|[2612.46307v1](http://arxiv.org/abs/2612.46307v1)|null|
-|**2026-12-29**|**Finding Errors Is Not Enough: Auditing Repair Opportunities in Continuous Korean Sign Language Interfaces**|Junghyun Lee et.al.|[2612.46305v1](http://arxiv.org/abs/2612.46305v1)|null|
-|**2026-12-29**|**Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting**|Yulin Song et.al.|[2612.46279v1](http://arxiv.org/abs/2612.46279v1)|null|
-|**2026-12-29**|**Deixis: Following Counterfactual Robot Instructions through Two Points**|Zijie Jin et.al.|[2612.46275v1](http://arxiv.org/abs/2612.46275v1)|null|
-|**2026-12-29**|**Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation**|Lihao Zhuang et.al.|[2612.46268v1](http://arxiv.org/abs/2612.46268v1)|null|
 
 #### Abstracts
+##### **Bridging Perceptual and Analytic Dynamics via Function Alignment**
+2612.47187v1 by Yuxuan Wu, Gus Xia
+
+Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive biases. We study how to preserve these functions while sharing information across representations. We consider two temporally paired representations of a physical process: high-dimensional perceptual observations and analytic states that capture physical regularities. We learn the perceptual dynamics from data and specify the analytic dynamics through explicit rules. We propose bidirectional function alignment, coupling the two predictors through independently trained adapters. Each adapter allows one predictor to use the other's history to correct errors it would otherwise make in isolation. Given an initial sequence of paired observations and states, the two predictors generate their respective trajectories without further observations. Each prediction then becomes part of the history on which both predictors rely. We analyze when a shared feature space constrains joint prediction and how errors propagate through this feedback loop. Across four settings ranging from controlled simulations to real-world storm nowcasting, the aligned predictors achieve lower mean and final-step errors in both domains than two unified baselines. By disabling each direction in turn, we show that a predictor can benefit from the corrections it supplies. We call for a broader view of multimodal alignment that encompasses both the representations of a process and the functions that predict its evolution.
+
+摘要：
+
+##### **WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations**
+2612.47164v1 by Suhwan Choi, Jaeyoon Jung, Seonghu Jeon, Woojin Cheong, MinSeo Kim, Tongmin Kim, Jin Hyeon Kim, Junsu Kim, Kyochul Jang, Junhyeok Choi, Hyunkoo Lee, Seungryong Kim, Youngjae Yu, Sunghwan Hong, Yunsung Lee
+
+Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observes, remembers and decides throughout each demonstration. After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PRO. WoRV-0 uses about 1/82 of the robot training GPU-hours and 1/84 of the model time per LIBERO-PRO episode reported for PEAR. Our model weights, code, and data are available at https://worv-ai.github.io/worv-0
+
+摘要：
+
+##### **Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med**
+2612.47157v1 by Deepti Gupta, Lulu Xie, Akshay Mhatre, Noujoud Nader, Lavanya Elluria, Jia Zou
+
+Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, FedProx, FedNova, FedAdam, FedYogi, and FedAdagrad): a baseline combining independent unimodal encoders (DenseNet-121 and BioBERT) and a medical vision-language model (LLaVA-Med) for joint image-text encoding. Both pipelines use frozen encoders and federated training of lightweight classification heads, keeping patient data local. Experiments under subject-wise client partitions demonstrate that joint vision-language representations consistently outperform independent unimodal features across federated settings. FedAvg achieves the best performance with LLaVA-Med (98.53% micro F1, 97.63% macro F1, and 98.68% AUROC), while SCAFFOLD achieves the best baseline performance (94.15% micro F1, 90.20% macro F1, and 89.26% AUROC). These findings demonstrate the effectiveness of domain-specific joint vision-language representations for privacy-conscious, report-informed federated multilabel thoracic disease classification.
+
+摘要：
+
+##### **Trojan Workers in Decentralized LLM Inference**
+2612.47153v1 by Niccolò Ronchetti
+
+Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easily catch fake workers. We test whether a Trojan worker can evade those monitors and still achieve defensive disruption. We run an exact local simulation of layer-sharded inference on two open-weight models (Ministral-3-8B and Qwen3-4B) and evaluate generated Python programs in an isolated unit-test sandbox. Our stealthy Trojan worker estimates the next token from its single layer's hidden state alone, then nudges activations strictly along directions typical of normal runs and within normal magnitude bounds. Our single-layer Trojan strategy succeeds at both evading statistical anomaly monitors and altering generated code. Aligning edits with normal activation directions drops per-token detection AUROC from near-perfect on random or norm-matched noise down to near-chance, avoiding rollback alarms so most tokens still flow through the Trojan worker. These stealthy edits alter generated Python programs on roughly half to over two-thirds of affected tasks and break working solutions, though aggregate pass@1 stays flat on compact 4B-8B models because breaking working programs is offset by flipping failing outputs into passing. Overall, single-layer monitor evasion with active output perturbation is achievable in layer-sharded swarms, leaving net functional sabotage to be tested on larger models or with coordinated multi-layer workers.
+
+摘要：
+
+##### **PixelWorld: Physically Consistent Video Generation with Pixel Programming**
+2612.47147v1 by Siyuan Ma, Ruotian Peng, Yuntian Wang, YuAn Wang, Yu Qi, Wenqian Zhang, Feiyang Liu, Cheng Ye, Yixuan Ye, Yatian Pang, Siyuan Wang, Zhen Liu, Yandong Wen, Weiyang Liu
+
+Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes and executes Python code to compute scene dynamics and output raw RGB frames directly, without external physics engines, 3D renderers, or diffusion models. Across 9 benchmarks covering physical video, embodied video, and image tasks, PixelWorld with GPT-6.3-Astra outperforms all compared diffusion and hybrid baselines on primary metrics. Evaluating 14 LLMs on the physical video tasks further shows that multiple LLM backbones broadly surpass existing video generators, while PixelWorld consistently outperforms both Blender and Blender-guided diffusion in controlled comparisons with GPT-6.2-Sol. Notably, PixelWorld can achieve lower generation costs than commercial video APIs, and with GPT-6.3-Astra still outperforms video diffusion baselines even without visual tokens. Our work establishes pixel programming as a simple, general paradigm for physical world modeling with LLMs directly in pixel space.
+
+摘要：
+
+##### **Grounding Video Understanding in 4D Motion Evidence**
+2612.47136v1 by Xuejun Zhang, Jiateng Liu, Jeonghwan Kim, Cheng Qian, Jiarui Yao, Hui Ren, Heng Ji
+
+Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this challenge, we propose a training-free framework that grounds video understanding in motion evidence from a frozen 4D perception model. Our query grounding localizes the relevant objects over time, while object-initialized point tracking establishes correspondences across frames. These correspondences support measuring the motion of these objects and how it changes over the video. We further incorporate camera motion and organize these complementary observations into query-grounded motion evidence. By connecting geometric measurements to the objects and events in the question, this evidence provides VLMs with an explicit basis for motion reasoning alongside the video's visual context. Experiments across five video benchmarks and five VLMs demonstrate substantial gains in motion understanding and reasoning, outperforming visual prompting and supervised fine-tuning on average. Averaged over these models, accuracy increases from 31.27% to 40.15% on TOMATO, and macro AP on CameraBench increases from 33.70% to 60.21%. Further analyses show that explicit directional meaning and quantitative magnitude are complementary, highlighting the importance of how geometric information is organized for language-based reasoning. The project page is available at https://xuejunzhang2002.github.io/4d-motion-evidence/
+
+摘要：
+
+##### **Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models**
+2612.47121v1 by Akshit Srivastava, Pin-Yu Chen
+
+Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally on labelled data. However, these data are often inaccessible across deployments due to privacy and data-sharing constraints and dedicated guard models are often too large to run alongside small, locally deployed models. Hence, this paper presents Federated Inference Guardrail (FIG), a framework in which LLM deployments contribute their activation statistics across harmful and benign data classes captured during inference to build a shared guardrail in a closed form and in a single round, without prompt sharing and with no iterative optimizations. Across two model families and three safety tasks, FIG matches a centrally trained probe on all data, improving AUPRC by up to 2.6x over a guardrail built by a single deployment alone, and outperforms dedicated guard models while adding over 40x less latency. Within FIG, adding noise once to the shared statistics comes within 0.015 AUPRC of differentially privacy training (DP-SGD) at a strong privacy, in one round instead of about 1,200 training rounds.
+
+摘要：
+
+##### **Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems**
+2612.47113v1 by Hamid Saeedi, Ali Nouruzi
+
+This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments. In the proposed architecture, selected users act as edge servers (SEs) that collaboratively assist others alongside a central server (CS). A joint optimization problem is formulated to integrate model training with resource allocation while accounting for data freshness and spatial correlation among user tasks. The correlation-aware formulation penalizes outdated and redundant data, leading to improved robustness against non-i.i.d. distributions. To solve the NP-hard problem efficiently, a projected gradient descent (PGD) method is developed. The simulation results demonstrate that the proposed cooperative approach achieves a balanced delay of 0.042 s, close to edge-only computing (0.033 s) and 30% lower than the CS-only mode, while improving clustering accuracy to 99.2% (up to 15% higher than the baseline). Moreover, it reduces the central server load by nearly half, ensuring scalability and latency compliance within 3GPP limits. These findings confirm that cooperation between SEs and the CS substantially enhances reliability and performance in distributed Edge-AI systems.
+
+摘要：
+
+##### **Widening Mathematics: On the Two Foci of Mathematics in the Age of AI**
+2612.47111v1 by Raffaele Marco Carbone, Marco D'Ambra
+
+It seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle reading the proofs and understanding them. Terence Tao describes this as a transition from scarcity to abundance of proofs. The ensuing debates - whether technical, institutional or epistemological - mostly seek new shared values and practices, while barely touching a prior unexpressed question: what mathematics is. We suggest thinking of mathematics as an ellipse with two foci. One focus, production, cares about expanding the corpus of formalized knowledge. Another focus, understanding, cares about appropriating and reinterpreting it for peers in mathematics or in other disciplines, for society and for the generations to come. We propose a brief historical summary to argue that, for centuries, the two foci coincided in practice: mathematics looked like a circle with the humans at its center. Mathematical formalism, developed at the beginning of the modern era to free the human mind from calculation, opened the way to separating the two foci, which nonetheless remained almost overlapped. AI pulls the foci clearly apart. Mathematics does not split into two disciplines: it can be described as one curve, with two visibly distinguished foci. More precisely, we argue that mathematical objects exist on the trajectory drawn by the two foci: their mode of being requires two distinct and equally legitimate kinds of work, each with its own felicity conditions.
+
+摘要：
+
+##### **EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots**
+2612.47105v1 by Xiangru Jian, Zhiang Wu, Lingwei Gu, Wei Pang, Jimmy Lin, Hong Zhang
+
+Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on fixed post-action delays, making them inefficient and leaving the GPU underutilized. To address these bottlenecks, we introduce EchoCUA, a lossless acceleration system that reuses earlier responses to accelerate decoding and repurposes post-action waits for speculative early inference. During decoding, EchoCUA merges candidate continuations retrieved from earlier responses with those from a lightweight draft model into a speculation tree verified in a single forward pass. After each action, EchoCUA uses adaptive visual stabilization to release screenshots promptly while concurrently prefilling shared context and launching speculative inference on candidate screenshots. Experiments on OSWorld and MobileWorld show that EchoCUA achieves a 1.55x-3.09x decoding speedup and reduces end-to-end task time by 39.7-53.8% over the autoregressive baseline while preserving task success rate.
+
+摘要：
+
+##### **Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models**
+2612.47103v1 by Yu Geng, Li Liu, William K. Cheung
+
+Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes. We investigate two innovative approaches to improving ADE extraction. The first uses biomedical knowledge graphs to guide model training through embedding space mapping. The second uses GPT to augment the training data and thereby distill knowledge from a large language model (LLM). Extensive experiments on the 2018 n2c2 dataset demonstrate that both approaches improve ADE detection while maintaining or improving model efficiency. Our findings suggest that integrating external knowledge and using LLMs for data augmentation can significantly improve both the accuracy and the memory efficiency of ADE extraction.
+
+摘要：
+
 ##### **Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture**
 2612.47086v1 by Zida Liang, Wencai Ye, Wenjin Wu, Peng Jiang
 
@@ -1549,87 +1626,12 @@ PatentSim, a general-purpose 8-billion-parameter embedding model adapted with ex
 
 摘要：
 
-##### **More Information Can Worsen Alignment in Spectral JEPAs**
-2612.46358v1 by Bashar Elnashef, Yoav Shalev, Lior Wolf
-
-Shared information need not yield aligned representations after independent training. In a finite spectral model of joint-embedding predictive architectures (JEPAs) with exact population whitening, we prove that revealing a hidden training residual forces positive alignment loss from exact agreement, with world law, objective, target and width fixed and both information floors zero. The information optimum and perturbation tools are classical; a bounded statement-level search found precedents for the ingredients but no statement combining them into this implication. We also give a sufficient channel condition for stable selection. In two synthetic worlds, five-seed neural experiments reproduce endpoint reversals under a corrected batch-whitened objective; the switching-family rank criterion fails, and soft-penalty or fixed-data variants do not reproduce all endpoints. Separate Flickr30k and COCO comparisons measure recipe reliability rather than this mechanism. In pre-registered Flickr development studies, stable image-identity codes of one to sixteen bits inserted into captions sharply reduce retrieval against a fixed image reference, while random, constant and heavily garbled codes do not; the registered dose and garbling orderings fail. Good views lead in the default Flickr cohort, but do not lead in the six-run-per-arm COCO development means. Averaging known same-image captions improves retrieval with frozen encoders and paired calibration. These population results give no general neural convergence guarantee.
-
-摘要：
-
-##### **Demystifying Maximum Attention-Logit Dynamics in Muon Training**
-2612.46356v1 by Tianyu Ruan, Fengzhuo Zhang, Shenggui Li, Shuche Wang, Tianwei Zhang, Shihua Zhang
-
-Muon has been widely adopted in language-model training due to its superior efficiency, yet the origin of its excess late-stage attention-logit growth remains unclear. Our work systematically investigates the maximum attention-logit dynamics in Muon training. First, by comparing different attention implementations and numerical precisions, we show that excess late-stage growth appears only with FlashAttention (FA) in Brain Floating Point 16 (BF16), indicating that it is not intrinsic to the optimizer design but originates from numerical errors. We further find that, after an early transient, the resulting gradient errors become persistently rank-one, with stable directions and consistent signs, causing them to accumulate coherently rather than cancel and producing structured high-logit heads. Second, motivated by this structure, we analyze a representative retrieval task with additive rank-one gradient errors and prove that the precision-induced logit gap is negligible in the early stage but becomes dominant later, directly linking the observed errors to the two-stage logit growth. Finally, we identify the FA intermediate quantities most responsible for this growth and mitigate it by selectively increasing their precision. Experiments show that these interventions provide a new trade-off between training performance and logit magnitude relative to existing methods.
-
-摘要：
-
-##### **Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation**
-2612.46346v1 by Kofoworola David-Okesola
-
-Agents that act through external tools draft replies from tool results, and a reply can state something the result does not support. Decision models, which return a probability for a typed question instead of generating text, can validate every such reply at a fraction of the cost and latency of an LLM judge. On raw tool results, however, they are markedly less accurate: on a 200-case comparison a decision model detects hallucinated replies with 84.5% accuracy where an LLM judge reaches 96.0%. We identify what closes this gap. In a factorial study with a pre-specified analysis plan, we vary six binary properties of the tool result's representation (64 formats) and evaluate Jev on 1,300 held-out cases from 25 actions across 10 applications. One property accounts for the effect. Writing dates, times, and amounts in human-readable form has a main effect of +13.8 accuracy points (95% CI 11.7 to 16.0) averaged over all combinations of the other properties; applied alone, it raises accuracy from 84.0% to 97.4%. The other five properties, including JSON versus plain lines and removal of noise keys, each change accuracy by less than one point. An ablation attributes the gain to stated weekdays and local times: on raw JSON the model misses 80% of wrong weekdays and 77% of time-zone errors. The effect holds on three applications unseen during development (+14.8 points) and on three other decision models (+6.1 to +9.9 points). With the best representation, the decision model reaches 97.5% against 98.5% for the LLM judge on the 200-case comparison, a difference that is not significant, at about one ninetieth of the cost. We conclude that decision models do not reliably derive facts such as weekdays and local times from structured data, and that the representation should state them. We release the dataset, harness, and all model scores at https://github.com/kofoworola/jev-format-study.
-
-摘要：
-
-##### **BanglaGram: A Large-Scale Machine-Checked Resource for Bengali Grammar in Lean 4**
-2612.46343v1 by Mohd. Ruhul Ameen
-
-A proof can establish a property of a Bengali word form while leaving its grammatical restrictions unspecified. BanglaGram links 2,098 entries from two Bengali grammar textbooks to Lean 4 definitions, theorems and proofs. Each entry records its source page and the passage it formalizes. All 2,098 modules compile. An audit of the 1,953 entries accepted during construction found no proof dependencies on Lean's placeholder axiom. A second automated evaluation compared the modules directly with the reconstructed pages and target passages, withholding intermediate specifications and earlier judgments. Of the 1,953 accepted entries, 1,147 (58.7%) passed this evaluation. The evaluator classified 632 of the remaining 806 as partial matches. These results distinguish proof validity from coverage of the source passage. Both evaluations used the same model family, and no human reference judgments were collected.
-
-摘要：
-
-##### **What Models Leave Behind: Building Richer CoT Traces from Answers and Actions**
-2612.46337v1 by Qi Wang, Han Zheng, Yue Xu, Chengcheng Wan, Jiaqi Deng, Jiangtao Wang
-
-Frontier models are naturally suited to serve as sources of supervisory signals, but due to their closed-source nature, researchers are usually unable to effectively obtain these supervisory signals. In this work, we present RECAST, a framework for acquiring structured, fine-grained, and verifiable process supervision from black-box language models through Socratic planning elicitation and evidence grounded execution reconstruction. Our experiments reveal that different language models share recurring planning activities despite substantial variation in their individual reasoning paths, providing an empirical foundation for a reusable elicitation framework. Building upon this shared structure, RECAST cap-tures intermediate calculations, alternative solution paths, counterexamples, and decision rationales that are frequently omitted during plan consolidation. Among the substantive reasoning additions identified in our follow-up audit, 61.5% were incompletely represented in the final plans, while RECAST preserved all identified propositions. Furthermore, RECAST achieved 98.86% accuracy in execution fact recovery, outperforming direct retelling of the same executions by 19.32 percentage points. Together, these findings demonstrate the value of acquiring reasoning information throughout the problem-solving process. By connecting exploratory reasoning, decision formation, and observable execution outcomes within a unified process representation, RECAST provides a practical approach to acquiring high-quality supervision beyond the information available in conventional model outputs. We hope that RECAST will facilitate future research into more effective reasoning distillation and the transfer of complex agentic capabilities from black-box teachers to student models. RECAST are available at https: //github.com/C1ove-ai/RECAST-CoT.
-
-摘要：
-
-##### **NAJD: A Parameter-Efficient End-to-End Speech-to-Speech Assistant for Gulf Arabic with a Focus on Najdi**
-2612.46332v1 by Jumana Alsubhi, Ahmed Alhusayni, Abdulrahman Gharawi, Israa Hamdine, Ibrahim Aldailami, Ahmad Shabana
-
-End-to-end spoken language models have demonstrated significant advances in speech understanding and generation. However, Gulf Arabic dialects remain underrepresented in existing research. We introduce NAJD (Najdi Audio for Joint Dialogue), a parameter-efficient end-to-end speech-to-speech assistant for Gulf Arabic, with a particular focus on Najdi, the dialect of central Saudi Arabia. It extends a released two-billion- parameter audio language model to listen to a question, answer it in Najdi text and speak the answer, while its language model stays frozen. Listening and answering train only 24.1M parameters, about 1.4% of the size of the language model. The voice is trained separately and switched on only after the answer is written, so it leaves the text unchanged. A frozen Arabic self-supervised encoder with a small adapter, together with a low-rank adapter on the frozen language model and more training speech, lowers the character error rate (CER) on held-out Najdi speech from 64.0% to 7.7%, the second-lowest of the six systems tested. After training on synthetic conversations, the share of replies that only repeat the question falls from 85% to at most 2%. The talker reads held-out texts with a CER of 3.5% by our listening model and 4.1% by Whisper large-v3. We also show why standard preference optimisation fails on a small talker, and present a guarded version whose CER is about 5 points lower than that of the standard version. On 500 spoken Najdi questions, the system answers 26.6% correctly, against 1.2% for the released model, and two native speakers rate the clarity of 30 spoken answers 3.7 out of 5.
-
-摘要：
-
-##### **ST-BiT: Spatio-Temporal Bipartite Transformer Network for Interaction-Preserving EEG-Based Dementia Subtyping**
-2612.46307v1 by Siddhant Ujjain, Vaibhav Kagathara, Pooja Singh, Tapan Gandhi, Sandeep Kumar
-
-EEG-based dementia classification often degrades under clinically realistic subject-wise evaluation due to non-stationarity and large inter-subject variability. A key modeling limitation is relation compression: many EEG-GNN pipelines encode functional connectivity as scalar edge weights and blur interaction structure during message passing, while models may also exploit subject-specific cues. We propose ST-BiT, a Spatio-Temporal Bipartite Transformer that represents electrodes as node tokens and functional interactions as explicit, learnable edge tokens. Edge tokens preserve pairwise coupling patterns and are updated only from their endpoint electrodes via incidence-masked cross-attention, while electrode tokens aggregate information only from incident edges. Window-wise sparse graphs are constructed from time-sample correlations of band-limited signals to sparsify and initialize edge tokens. ST-BiT combines this interaction-preserving backbone with temporal self-attention, lightweight band attention, and domain-adversarial alignment to reduce subject bias. On OpenNeuro ds006036 (eyes-open with photic stimulation), using leakage-free subject-wise stratified 5-fold cross-validation with nested model selection, ST-BiT achieves 93.0% accuracy for CN vs. (AD+FTD) and 76.1% for CN/AD/FTD, outperforming classical ML and GNN baselines under identical folds. To assess robustness across recording states and align with prior work on this cohort, we also evaluate on the ds004504 (eyes-closed) dataset.
-
-摘要：
-
-##### **Finding Errors Is Not Enough: Auditing Repair Opportunities in Continuous Korean Sign Language Interfaces**
-2612.46305v1 by Junghyun Lee, Hwiseo Kim, Yeonhee Kim, Minjeong Kim, Junhyug Noh
-
-Confidence-based clarification can identify uncertain sign-language predictions, but a selected error may still be impossible to correct through the interface. We retrospectively audit these repair opportunities in Conversational Repair Loop (CRL), a prototype for reviewing continuous Korean Sign Language (KSL) recognition. On 56 clips, confidence-based selection captures 23.0% of erroneous predictions under a two-question-per-clip cap, close to a proposal-constrained error-selection oracle (23.7%). Yet only 34/140 wrong-gloss predictions contain their reference label among five displayed candidates, and 37/87 missed signs lack any overlapping predicted segment. Under idealized user responses, confidence-selected corrections improve gloss F1 from 22.5 to 24.9 with candidate selection alone, versus 32.2 when typed labels are allowed. A hand-aware analysis also reveals that the single-stream evaluation target excludes annotations overlapping many apparent insertion errors and simultaneous non-dominant-hand signs. These results motivate evaluating clarification through question budgets, temporal coverage, available actions, and annotation scope, rather than error selection alone. No human correction or communication benefit is claimed.
-
-摘要：
-
-##### **Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting**
-2612.46279v1 by Yulin Song, Chenxi Sun, Jianwei Huang
-
-Electric-vehicle (EV) charging co-starting concentrates charging load within a short time interval. We examine whether large language model (LLM)-based scheduling agents amplify this concentration beyond co-starting driven by shared low prices. A replay of 312 tasks from four households shows that LLM agents increase co-starting. We find that one-shot selection and the order of input candidates for LLM agents affect their choices among equal-cost start times. We therefore propose a two-stage method. First, households independently reorder the AI agent's input candidates to disperse initial starts. Second, to meet tariff budgets and limits on new starts for each interval, a coordinator uses minimum-cost flow to handle tasks that compete for the same alternative intervals and identify the fewest proposal changes. From the original sequential wait/start replay to the final schedules after independent shuffling and central adjustment, co-starting drops from 58.25% to 11.99% for Qwen and from 55.34% to 16.41% for Gemma. Code is available at https://github.com/SYLLABLE604/agent-induces-EV-costarting.
-
-摘要：
-
-##### **Deixis: Following Counterfactual Robot Instructions through Two Points**
-2612.46275v1 by Zijie Jin, Shuai Zhao, Chaomin Huang, Haoran Tao, Tianchi Xu, Changyue Shi, Yufeng Zhang, Jianguo Qiu
-
-Vision-language-action models fine-tuned on robot demonstrations often ignore the instruction. Asked to pick up a ramekin where they were trained to move a bowl, they move the bowl. Deixis, named after words like "this" that refer by pointing, passes the instruction to the policy only as two points. A fine-tuned vision-language model, the pointer, reads instruction and image and marks the object to pick and the place to put it. The policy sees the image centred on or masked around these points, under a fixed prompt. On LIBERO-CF Spatial, which changes only the instruction, success rises from 7% to 53% for X-VLA and from 20% to 61% for $π_{0.5}$ over the same policy fine-tuned with the instruction. On VLABench, the first object grasped is more often the instructed one, but only $π_{0.5}$ completes more tasks, and X-VLA loses success on the original instructions. With policy weights fixed, retraining the pointer on negation raises success on negated instructions, with two candidate bowls, from about one to about eight in ten, and retraining it on translated instructions raises success in Chinese and German. Also reading the words changes little on LIBERO-CF Spatial, helps X-VLA with grocery items and hurts $π_{0.5}$ under negation.
-
-摘要：
-
-##### **Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation**
-2612.46268v1 by Lihao Zhuang, Wei Chen, Delu Zeng
-
-Large Reasoning Models trained with reinforcement learning and long Chain-of-Thought supervision perform well on mathematics, formal logic, programming, and scientific tasks, but their reasoning traces frequently become longer and more repetitive than accuracy gains justify. This survey reviews single-trajectory methods for maintaining or improving accuracy with fewer output tokens, counting both reasoning and answer tokens while setting aside parallel test-time scaling, serving-system optimizations, multi-model routing, tool-augmented agents, and readability analyses. We first review empirical causes of inefficiency, including overthinking, underthinking, training-induced length bias, limits on self-correction, redundancy-detection criteria, and token utility. For explicit methods, we separate two distinct dimensions: process efficiency controls how much explicit thinking a model performs, and representation efficiency changes the form of intermediate steps. We then cover implicit and latent reasoning methods, where output-token counts alone do not capture internal computation and must be read alongside latent depth, FLOPs, and latency. Covering literature through December 2026, we summarize evaluation metrics, reported accuracy-length trade-offs, multimodal extensions, and open evaluation problems.
-
-摘要：
-
 
 ### Knowledge Graphs
 |Publish Date|Title|Authors|Homepage|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-29**|**Widening Mathematics: On the Two Foci of Mathematics in the Age of AI**|Raffaele Marco Carbone et.al.|[2612.47111v1](http://arxiv.org/abs/2612.47111v1)|null|
+|**2026-12-29**|**Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models**|Yu Geng et.al.|[2612.47103v1](http://arxiv.org/abs/2612.47103v1)|null|
 |**2026-12-29**|**Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation**|Dario Garigliotti et.al.|[2612.47078v1](http://arxiv.org/abs/2612.47078v1)|null|
 |**2026-12-29**|**Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization**|Yiyang Chen et.al.|[2612.46991v1](http://arxiv.org/abs/2612.46991v1)|null|
 |**2026-12-29**|**Self-improving AI successfully performs spine interventions**|Blanca Inigo et.al.|[2612.46970v1](http://arxiv.org/abs/2612.46970v1)|null|
@@ -1728,10 +1730,22 @@ Large Reasoning Models trained with reinforcement learning and long Chain-of-Tho
 |**2026-12-26**|**Inheriting Generalizable Knowledge from LLMs to Diverse Vertical Tasks**|Chang Liu et.al.|[2612.42686v1](http://arxiv.org/abs/2612.42686v1)|null|
 |**2026-12-26**|**AgentMe: A Platform for Owner-in-the-Loop Agent-to-Agent Matching and Negotiation**|Kaikai An et.al.|[2612.42621v1](http://arxiv.org/abs/2612.42621v1)|null|
 |**2026-12-26**|**FARO: Detecting Errors in Written Medical Answers from a Language Model's Final-Token Activations**|Joe Logan et.al.|[2612.42585v1](http://arxiv.org/abs/2612.42585v1)|null|
-|**2026-12-26**|**LTX2.5-SVS: Toward Streaming Joint Singing and Video Generation**|Gaobin Yang et.al.|[2612.42539v1](http://arxiv.org/abs/2612.42539v1)|null|
-|**2026-12-26**|**MiniDots: A Minimalist Harness for Proactive and Personal Agents**|Fangzhou Xie et.al.|[2612.42491v1](http://arxiv.org/abs/2612.42491v1)|null|
 
 #### Abstracts
+##### **Widening Mathematics: On the Two Foci of Mathematics in the Age of AI**
+2612.47111v1 by Raffaele Marco Carbone, Marco D'Ambra
+
+It seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle reading the proofs and understanding them. Terence Tao describes this as a transition from scarcity to abundance of proofs. The ensuing debates - whether technical, institutional or epistemological - mostly seek new shared values and practices, while barely touching a prior unexpressed question: what mathematics is. We suggest thinking of mathematics as an ellipse with two foci. One focus, production, cares about expanding the corpus of formalized knowledge. Another focus, understanding, cares about appropriating and reinterpreting it for peers in mathematics or in other disciplines, for society and for the generations to come. We propose a brief historical summary to argue that, for centuries, the two foci coincided in practice: mathematics looked like a circle with the humans at its center. Mathematical formalism, developed at the beginning of the modern era to free the human mind from calculation, opened the way to separating the two foci, which nonetheless remained almost overlapped. AI pulls the foci clearly apart. Mathematics does not split into two disciplines: it can be described as one curve, with two visibly distinguished foci. More precisely, we argue that mathematical objects exist on the trajectory drawn by the two foci: their mode of being requires two distinct and equally legitimate kinds of work, each with its own felicity conditions.
+
+摘要：
+
+##### **Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models**
+2612.47103v1 by Yu Geng, Li Liu, William K. Cheung
+
+Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes. We investigate two innovative approaches to improving ADE extraction. The first uses biomedical knowledge graphs to guide model training through embedding space mapping. The second uses GPT to augment the training data and thereby distill knowledge from a large language model (LLM). Extensive experiments on the 2018 n2c2 dataset demonstrate that both approaches improve ADE detection while maintaining or improving model efficiency. Our findings suggest that integrating external knowledge and using LLMs for data augmentation can significantly improve both the accuracy and the memory efficiency of ADE extraction.
+
+摘要：
+
 ##### **Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation**
 2612.47078v1 by Dario Garigliotti, Bjarte Johansen, Jakob Vigerust Kallestad, Jan Arne Telle
 
@@ -2419,24 +2433,12 @@ Language models state wrong medical answers as confidently as right ones, which 
 
 摘要：
 
-##### **LTX2.5-SVS: Toward Streaming Joint Singing and Video Generation**
-2612.42539v1 by Gaobin Yang, YingJie Sun, Zhihao Lai
-
-We present LTX2.5-SVS, to our knowledge the first model that jointly generates singing voice and video, and does so as a streaming generator. Our system is built from a bidirectional 22B audio-video diffusion foundation through a three-stage pipeline: (1) singing-voice synthesis (SVS) capability training on the bidirectional foundation, injecting lyric, melody, and singer-timbre conditioning; (2) block-causal adaptation, which converts the bidirectional model into a dual-stream, block-causal generator trained by teacher forcing with closed-loop error recycling; and (3) distribution-matching distillation (DMD) with self-forcing that compresses the block-causal generator to few denoising steps per block while preserving singing-driven lip sync. Trained on short (~5 s) clips, the block-causal generator produces minute- level audio-video, several times its training horizon, in a single autoregressive rollout. We evaluate the generated singing voice and video separately.
-
-摘要：
-
-##### **MiniDots: A Minimalist Harness for Proactive and Personal Agents**
-2612.42491v1 by Fangzhou Xie, Ziyang Zhou, Kun Wang, Moayad Aloqaily, Safa Otoum, Yan Feng, Hongyan Hao, Zhigang Zeng
-
-Personal LLM agents operate in dynamic multi-session workflows where user preferences and needs evolve and agents must proactively address unstated requirements. Existing personal-agent harnesses stack complex modules, yet still conflate storing memory with knowing when it applies and relegate proactivity to external triggers. We introduce MiniDots, a minimalist personal-agent harness in which a central orchestrator coordinates four lightweight specialists -- Memory, Invoke, Skill, and Working -- over a unified personal workspace. By integrating persistent user knowledge, reusable skills, and proactive consultation into live execution, MiniDots forms a compact ground-execute-verify-retain loop. Instantiated with GLM-5.2, MiniDots outperforms frontier-model baselines and established agent harnesses such as Hermes, OpenClaw, and OneDayAgent across AgentIF-OneDay, $π$-Bench, and VitaBench 2.0, delivering substantial gains on proactive personal assistance -- +11.0 points on AgentIF-OneDay's Latent Instruction Inference, +5.8/+5.3 (proactivity/completeness) on $π$-Bench and +5.4 on VitaBench 2.0 over the strongest same-backbone baselines -- while lying on the performance-efficiency Pareto frontier. The code is available at https://github.com/123xfz/minidots.
-
-摘要：
-
 
 ### Medical explainable AI
 |Publish Date|Title|Authors|Homepage|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-29**|**Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med**|Deepti Gupta et.al.|[2612.47157v1](http://arxiv.org/abs/2612.47157v1)|null|
+|**2026-12-29**|**Widening Mathematics: On the Two Foci of Mathematics in the Age of AI**|Raffaele Marco Carbone et.al.|[2612.47111v1](http://arxiv.org/abs/2612.47111v1)|null|
 |**2026-12-29**|**Hidden in the Picture: Can Agents Secretly Communicate Through Images?**|Rohit Saxena et.al.|[2612.46990v1](http://arxiv.org/abs/2612.46990v1)|null|
 |**2026-12-29**|**Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective**|Yexiang Liu et.al.|[2612.46804v1](http://arxiv.org/abs/2612.46804v1)|null|
 |**2026-12-29**|**A Deep Dive into Privileged Critics for Agentic RL**|Xintong Zhang et.al.|[2612.46772v1](http://arxiv.org/abs/2612.46772v1)|null|
@@ -2535,10 +2537,22 @@ Personal LLM agents operate in dynamic multi-session workflows where user prefer
 |**2026-12-18**|**Holding the Ground: Context-Grounded, Closed-Loop LLM Orchestration of Endpoint Security Through AI-Free Agents**|Daniel Kwaku Ntiamoah Addai et.al.|[2612.31458v1](http://arxiv.org/abs/2612.31458v1)|null|
 |**2026-12-18**|**Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression**|Patrik P. Süli et.al.|[2612.31030v1](http://arxiv.org/abs/2612.31030v1)|null|
 |**2026-12-18**|**Incoherent Feedback: Eliminating Massive Activations at Softmax Boundaries**|Peng Xu et.al.|[2612.31016v2](http://arxiv.org/abs/2612.31016v2)|null|
-|**2026-12-18**|**MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment**|Kai Tzu-iunn Ong et.al.|[2612.30989v2](http://arxiv.org/abs/2612.30989v2)|null|
-|**2026-12-18**|**Beyond AI for Software Engineering: When Agent Skills Leave the Codebase**|Matteo Vaccargiu et.al.|[2612.30917v1](http://arxiv.org/abs/2612.30917v1)|null|
 
 #### Abstracts
+##### **Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med**
+2612.47157v1 by Deepti Gupta, Lulu Xie, Akshay Mhatre, Noujoud Nader, Lavanya Elluria, Jia Zou
+
+Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, FedProx, FedNova, FedAdam, FedYogi, and FedAdagrad): a baseline combining independent unimodal encoders (DenseNet-121 and BioBERT) and a medical vision-language model (LLaVA-Med) for joint image-text encoding. Both pipelines use frozen encoders and federated training of lightweight classification heads, keeping patient data local. Experiments under subject-wise client partitions demonstrate that joint vision-language representations consistently outperform independent unimodal features across federated settings. FedAvg achieves the best performance with LLaVA-Med (98.53% micro F1, 97.63% macro F1, and 98.68% AUROC), while SCAFFOLD achieves the best baseline performance (94.15% micro F1, 90.20% macro F1, and 89.26% AUROC). These findings demonstrate the effectiveness of domain-specific joint vision-language representations for privacy-conscious, report-informed federated multilabel thoracic disease classification.
+
+摘要：
+
+##### **Widening Mathematics: On the Two Foci of Mathematics in the Age of AI**
+2612.47111v1 by Raffaele Marco Carbone, Marco D'Ambra
+
+It seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle reading the proofs and understanding them. Terence Tao describes this as a transition from scarcity to abundance of proofs. The ensuing debates - whether technical, institutional or epistemological - mostly seek new shared values and practices, while barely touching a prior unexpressed question: what mathematics is. We suggest thinking of mathematics as an ellipse with two foci. One focus, production, cares about expanding the corpus of formalized knowledge. Another focus, understanding, cares about appropriating and reinterpreting it for peers in mathematics or in other disciplines, for society and for the generations to come. We propose a brief historical summary to argue that, for centuries, the two foci coincided in practice: mathematics looked like a circle with the humans at its center. Mathematical formalism, developed at the beginning of the modern era to free the human mind from calculation, opened the way to separating the two foci, which nonetheless remained almost overlapped. AI pulls the foci clearly apart. Mathematics does not split into two disciplines: it can be described as one curve, with two visibly distinguished foci. More precisely, we argue that mathematical objects exist on the trajectory drawn by the two foci: their mode of being requires two distinct and equally legitimate kinds of work, each with its own felicity conditions.
+
+摘要：
+
 ##### **Hidden in the Picture: Can Agents Secretly Communicate Through Images?**
 2612.46990v1 by Rohit Saxena, Pasquale Minervini
 
@@ -3229,20 +3243,6 @@ Usually, finding a numerical relationship in tabular data means discovering the 
 2612.31016v2 by Peng Xu, Jiacheng Sun
 
 Muon preserves rotational symmetry across Transformer trunk weights, yet deep residual layers still concentrate activation energy onto one coordinate. Tracing these massive activations reveals a boundary mismatch where per-token normalization leaves a nonzero cross-token mean entering the LM head on AdamW. Calibrating skewed token frequencies under softmax loss drives a rank-1 common-mode gradient along this shared mean. Coordinate-wise AdamW concentrates this gradient onto individual axes faster than biases absorb and feeds spikes into deep layers. Because vocabulary calibration relies on this shared mean, zeroing it degrades language modeling. We instead introduce HadaSmooth, a fixed Hadamard rotation before the output head that extends symmetrically to tied embeddings, scatters return gradients uniformly across residual axes, and folds offline into weights. Up to 9B MoE pretraining, HadaSmooth cuts late-layer channel concentration by $54\times$ and lifts low-bit quantized accuracy by up to $8.5$ pp at zero inference cost. Pointwise shift invariance further explains why unrotated causal attention keys self-cancel common-mode gradients unlike rotary projections or Sigmoid routers, and yields foldable mean centering that eliminates Softmax MoE dead experts. We release code, evaluation scripts, and pretrained checkpoints at https://github.com/BellXP/IncoherentFeedback.
-
-摘要：
-
-##### **MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment**
-2612.30989v2 by Kai Tzu-iunn Ong, Juhyun Park, Eun Young Choi, Seung-won Hwang, Daye Nam, Jinyoung Yeo
-
-Large language models are increasingly deployed as collaborative partners in the clinical domain, supporting clinicians through interaction. Yet their evaluation often relies on MedQA-style benchmarks that assess LLM knowledge in non-interactive, standalone settings. This evaluation-deployment gap raises a question: does an LLM's standalone performance reflect its ability to support clinicians through interaction? Across 20 LLMs, we observe large performance drops in deployment-like interactions, even on cases that the LLMs can solve in standalone settings (e.g., Claude-Opus-5 exhibits an 11.4% drop in decision accuracy). This shows that standalone evaluation alone is not sufficient to anticipate LLMs' failures in deployment. To address deployment-time failures before deployment, we introduce MedCOBE, a simulation sandbox that evaluates LLMs via deployment-like clinician-AI interactions. MedCOBE quantifies LLMs' interaction behavior: ability to properly react to clinician input in interaction, while isolating failed behavior from knowledge limitations. The MedCOBE score correlates more strongly with collaboration outcomes than standalone accuracy does (rho = 0.820 vs. 0.409). Moreover, MedCOBE produces behavioral profiles that reveal each LLM's interaction tendencies associated with failed collaboration, i.e., frequent sycophancy towards incorrect clinician hypotheses or obstruction of correct ones. We further show that these profiles can enable targeted mitigation of collaboration failure at both model and system levels, establishing MedCOBE as both an evaluation design and an actionable insight for safer deployment in clinical contexts.
-
-摘要：
-
-##### **Beyond AI for Software Engineering: When Agent Skills Leave the Codebase**
-2612.30917v1 by Matteo Vaccargiu, Giuseppe Destefanis, Daniel Graziotin
-
-Generative AI reaches people as patients, clients, and citizens, and software agents extend what it does for them through skills: natural-language instruction files that tell an agent what to do and when. The skill format was designed for software engineering (SE) tasks and carries none of the review that SE applies to code, yet millions of skill files have appeared on GitHub, and which domains they serve is unknown. If skills encode procedures from medicine or law, the format has reached people who hand professional tasks to agents and who may not be able to check what a skill instructs. We select 253,002 skills from the GitSkills dataset with a domain-keyword filter, classify them into the OECD Fields of Research and Development with zero-shot large language model prompting validated against manual annotation, and compare how widely skills in each field are copied and how often they are revised. We find that (i) 40.8% of these keyword-selected skills target professional domains outside SE, led by the social sciences, followed by the humanities, medicine, and the natural sciences; (ii) these skills resemble SE skills in structure but, in most fields, are copied to more repositories and revised less often; and (iii) medical skills are the least revised of any field. Skills on GitHub thus carry procedures from professional domains in a format that records no domain review. The format and the practices that could govern it both belong to software engineering; the review must come from the professions.
 
 摘要：
 

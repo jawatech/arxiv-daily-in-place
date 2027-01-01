@@ -2,6 +2,9 @@
 ### Medical explainable AI
 |Publish Date|Title|Authors|Homepage|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-31**|**Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access**|Achira Lin et.al.|[2612.51072v1](http://arxiv.org/abs/2612.51072v1)|null|
+|**2026-12-31**|**The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education**|YongKyung Oh et.al.|[2612.50306v1](http://arxiv.org/abs/2612.50306v1)|null|
+|**2026-12-31**|**X-CEED: eXplainable CAM-based Entropy framework for joint Estimation and Detection**|Yibeltal Abebaw Molla et.al.|[2612.50161v1](http://arxiv.org/abs/2612.50161v1)|null|
 |**2026-12-30**|**Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion**|Benito van der Zander et.al.|[2612.49087v1](http://arxiv.org/abs/2612.49087v1)|null|
 |**2026-12-30**|**When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks**|Yiming Liu et.al.|[2612.48948v1](http://arxiv.org/abs/2612.48948v1)|null|
 |**2026-12-30**|**TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in Clinical Decision Support System**|Lorenzo Mannocci et.al.|[2612.48712v1](http://arxiv.org/abs/2612.48712v1)|null|
@@ -63,7 +66,7 @@
 |**2026-12-23**|**Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents**|Erica Martin et.al.|[2612.40017v1](http://arxiv.org/abs/2612.40017v1)|null|
 |**2026-12-23**|**Learning Instance-Specific Neural Decision Trees with Hypernetworks**|Simone Piaggesi et.al.|[2612.39928v1](http://arxiv.org/abs/2612.39928v1)|null|
 |**2026-12-23**|**Recovering identifiable principal eigenvectors: sparsity, regularized autoencoders, and independent principal component analysis (part I: linear perspective)**|Fahdi Kanavati et.al.|[2612.39595v1](http://arxiv.org/abs/2612.39595v1)|null|
-|**2026-12-23**|**MV-JEPA: A World Model for Planning across Observation Conditions**|Kaibo Xiang et.al.|[2612.39254v1](http://arxiv.org/abs/2612.39254v1)|null|
+|**2026-12-23**|**MV-JEPA: A World Model for Planning across Observation Conditions**|Kaibo Xiang et.al.|[2612.39254v2](http://arxiv.org/abs/2612.39254v2)|null|
 |**2026-12-23**|**Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?**|Nicholas Chen et.al.|[2612.39205v1](http://arxiv.org/abs/2612.39205v1)|null|
 |**2026-12-23**|**The wearable as part of the N-of-1 trial: measurement error, feedback and the role of agentic artificial intelligence**|Miguel Baidal et.al.|[2612.39165v1](http://arxiv.org/abs/2612.39165v1)|null|
 |**2026-12-23**|**Explainable AI for Scientific Discovery**|Susana Nunes et.al.|[2612.39083v1](http://arxiv.org/abs/2612.39083v1)|null|
@@ -99,11 +102,29 @@
 |**2026-12-21**|**XPFN: Learning Zero-Shot Tabular Prediction and Explanation from Prior-Sampled Response Functions**|Rui Deng et.al.|[2612.34571v1](http://arxiv.org/abs/2612.34571v1)|null|
 |**2026-12-19**|**Admission Before Arithmetic: Scaling and Anti-Scaling in LLM Inference**|Michael Gschwind et.al.|[2612.32537v1](http://arxiv.org/abs/2612.32537v1)|null|
 |**2026-12-19**|**PATH-GRPO: Placement-Aware Teacher Hinting for Data-Scarce Multi-Turn Agents**|Shubhashis Roy Dipta et.al.|[2612.32529v1](http://arxiv.org/abs/2612.32529v1)|null|
-|**2026-12-19**|**Lifted Goal-Directed Causal Reasoning over Relational Models**|Malte Luttermann et.al.|[2612.32433v1](http://arxiv.org/abs/2612.32433v1)|null|
-|**2026-12-19**|**Towards Scalable Discovery and Explanation of Sparse Neurons That Shape Model Behavior**|Yuejia Li et.al.|[2612.31979v1](http://arxiv.org/abs/2612.31979v1)|null|
-|**2026-12-18**|**NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks**|Ridlo Abelian et.al.|[2612.31735v1](http://arxiv.org/abs/2612.31735v1)|null|
 
 #### Abstracts
+##### **Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access**
+2612.51072v1 by Achira Lin, Chao Zhang
+
+Long-term memory systems have moved well beyond single-step retrieval, yet the retriever remains virtually the only reusable component, leaving strong mechanisms across systems unable to work together. We propose RED, a framework partitioning memory access by consumed inputs and output purpose into three independently designable, reusable units: Retrieve (R), Expand (E), and Decide (D). Changing the design unit requires evaluation to change in step: rather than relying mainly on question-answering (QA) accuracy, which entangles stages, we measure candidate-pool and final-delivery completeness on fixed upstream inputs alongside QA. With this distinction, redesigning HippoRAG 2 and SimpleMem through RED exposes attribution errors while surpassing both native systems in QA and cutting build-and-query API cost by over 92%. Across 18 single-pass cross-system combinations, R, E, and D main effects explain 88.8% of delivery variance, with ReFind-style expansion consistently beating deeper retrieval on multi-hop queries. Comparing pointwise rerankers, SetR-style prompting, and decision models inside D guides two systems: RED-Compose for multi-hop-heavy settings and RED-Direct when multi-hop queries are less common. Both surpass all three native baselines on the 469-question suite; on an expanded 997-question LoCoMo evaluation, RED-Compose leads all native baselines on both readers, cutting SimpleMem's frontier-reader cost by 56% overall and gaining +5.7-8.2 pp on all 280 multi-hop items. In designing memory access, the central question is no longer how to build a whole system from scratch, but how to design, advance, and compose R, E, and D.
+
+摘要：
+
+##### **The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education**
+2612.50306v1 by YongKyung Oh
+
+A machine learning notebook can run without error even when data leakage invalidates its performance estimate on new data. As generative artificial intelligence (AI) makes notebooks easier to produce, instructors need to teach and assess how students verify results. The AI Co-Educator pairs a semester workflow with a Verification Contract. Students specify the task, predict a result by hand, test a counterexample, explain the outcome, and document the check so others can repeat it. A public-data dry run and a synthetic stress test of closed and open-weight models illustrate pre-release testing. The leakage probe detected few changes and was more often unavailable, usually because the solution returned no shifted-test output. Closed models scored higher when the prompt named the scored checks. Most open-weight runs returned no usable output. Instructors can use these checks to refine assignment specifications and rubrics before release.
+
+摘要：
+
+##### **X-CEED: eXplainable CAM-based Entropy framework for joint Estimation and Detection**
+2612.50161v1 by Yibeltal Abebaw Molla, Abdul Karim Gizzini, Yahia Medjahdi, Ahmed Meddahi
+
+Deep Learning (DL) has emerged as a promising paradigm for wireless receivers, enabling Joint Channel Estimation and Signal Detection (JCESD) with superior performance over conventional methods. However, their black-box nature and high computational complexity hinder transparency, reliability, and practical deployment. To bridge this gap, we introduce X-CEED, an Entropy-CAM-based explainable artificial intelligence (XAI) framework. By integrating Shannon entropy measure, X-CEED effectively suppresses noisy and low-informative inputs, kernels, and layers while isolating critical decision-making features. The results reveal that DL-based JCESD reliably leverages pilot symbols to extract high-level representations from data symbols for Log-Likelihood Ratio (LLR) estimation. Furthermore, these explanations guide an XAI-assisted structural optimization process to efficiently compress the employed architecture. Experimental results demonstrate that X-CEED reduces the computational complexity of DenseNet and DeepRx JCESD models by 70.13% and 86.34%, respectively, while fully preserving bit error rate (BER) performance. These findings establish X-CEED as an interpretable and complexity-efficient solution for reliable DL-based physical-layer design.
+
+摘要：
+
 ##### **Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion**
 2612.49087v1 by Benito van der Zander
 
@@ -533,7 +554,7 @@ Principal component analysis (PCA) is intrinsically connected to linear autoenco
 摘要：
 
 ##### **MV-JEPA: A World Model for Planning across Observation Conditions**
-2612.39254v1 by Kaibo Xiang, Qingfeng Liu
+2612.39254v2 by Kaibo Xiang, Qingfeng Liu
 
 Goal-conditioned planning can fail when the current observation and the goal image differ in camera pose or background, even if the world model has encountered both observation conditions during training. We propose the Multi-View Joint-Embedding Predictive Architecture (MV-JEPA), a latent world model for planning across observation conditions. The key idea is cross-view prediction. Given synchronized views of a trajectory, MV-JEPA makes a single action-conditioned prediction per view at each time step and matches it to the latent representations of the next world state across all views. We show that the resulting prediction loss decomposes exactly into a consensus prediction term and a pairwise alignment term, explaining how cross-view prediction encourages invariance to observation conditions. At planning time, MV-JEPA requires only a single current view and one goal image. Across three simulated environments, mean planning success under mismatched observation conditions is 1.2% for the original LeWorldModel and 0.6% for a baseline trained on both views without cross-view prediction. With the same paired training data, MV-JEPA outperforms this baseline under mismatched conditions in all 18 combinations of environment, model capacity and training seed. Its mean success rate reaches 28.6% under mismatched conditions, close to its 27.4% under matched conditions.
 
@@ -787,27 +808,6 @@ A smaller model checkpoint leaves more GPU memory for request state, allowing la
 2612.32529v1 by Shubhashis Roy Dipta, Xiaohu Xie, Daniel Bis, Lichao Wang, Benjamin Z. Yao
 
 Training a language-model agent with reinforcement learning (RL) is hard when training tasks are few and most attempts fail. With so few tasks, a supervised warm start before RL has little to learn from. Group-relative methods such as GRPO learn from reward differences within a group of attempts, so a group in which every attempt fails gives no learning signal. Most existing hint methods for such groups study single-turn reasoning, where the hint can only go in the prompt. In a multi-turn agent, a hint can enter at any turn, so where it enters becomes a design choice. We introduce PATH-GRPO (Placement-Aware Teacher Hinting with GRPO). When every attempt fails, a teacher chooses a restart turn, reads the reference solution, and writes an insight that explains how to find the answer. The policy retries from that turn, and we remove the insight before the update (stripping), so that the update sees the same inputs as evaluation, where the policy gets no help. With only 90 AppWorld tasks and 45 TravelPlanner queries, PATH-GRPO improves over GRPO at both 4B and 9B, on AppWorld Test-Challenge scenario goal completion (+13.2 and +9.2 points) and TravelPlanner leaderboard test success (+29.1 and +4.5). Our extensive ablations show that placement matters: on the main metrics, placing the insight at a teacher-chosen restart turn scores higher than placing it in the prompt or at a random turn. For these turn-level retries, both stripping the insight and letting the insight-generator teacher read the reference solution also yield higher scores on these metrics.
-
-摘要：
-
-##### **Lifted Goal-Directed Causal Reasoning over Relational Models**
-2612.32433v1 by Malte Luttermann, Marcel Gehrke, Ralf Möller
-
-An agent reasoning about how to reach a given goal should be able not only to predict the effect of a fixed intervention (i.e., action) but also to decide which interventions to perform in order to bring about a desired outcome. We introduce goal-directed causal queries over relational causal models, which ask for a (minimal or cost-minimal) set of actions that achieves a goal such as raising the probability of a target event above a threshold. Building on lifted causal inference in parametric causal factor graphs, we show that lifting collapses an otherwise exponential search over action sets: For exchangeable individuals only the number of treated individuals matters, so the search reduces to a one-dimensional count. We formalise four goal-directed query types: "Whom to treat", "how many", cost-minimal action sets, and top-k alternatives and give a lifted algorithm answering them efficiently. The resulting action sets are inherently explainable as every computed action set is justified by the underlying causal structure of the model. Our experiments show that the lifted search needs at most 27 causal inference calls on every instance with up to 100 candidate individuals, whereas the number of calls of a propositional search already exceeds 5400 for 14 candidate individuals.
-
-摘要：
-
-##### **Towards Scalable Discovery and Explanation of Sparse Neurons That Shape Model Behavior**
-2612.31979v1 by Yuejia Li, Chenhao Yang, Xiyuan Yang
-
-Fine-tuning is widely used to adapt large language models to specific domains and downstream tasks. Yet even fine-tuning on seemingly benign data can induce unexpected behaviors in settings unrelated to the training task. Existing mechanistic approaches typically characterize these behavioral shifts using coarse layer-wise residual vectors or rely on costly sparse autoencoders trained separately for each checkpoint. An open question is whether these unintended side effects can be localized, controlled, and explained directly in the model's native neuron basis. We introduce DACE (Differential Attribution, Control, and Explanation) to address this question. By combining fine-tuning-induced activation shifts with estimates of how those shifts affect the target behavior, DACE identifies a small set of neurons that consistently contribute to the behavior across prompts. We evaluate DACE on 12 behaviors from DSSE-1.1 and EMERGE across four models with up to 70B parameters. In most model-behavior pairs, the target behavior can be induced in the base model and suppressed in the fine-tuned model by editing at most 0.03% of the model's MLP neurons. Reversing the activation shifts preserves most fine-tuning gains. This suppressive effect can also generalize to behaviors not used to select the neurons. Further analysis reveals three overlapping neuronal roles---discourse stance, general persona, and topic-specific vocabulary---and distinguishes neurons that influence the meaning of a response from those that shape its wording.
-
-摘要：
-
-##### **NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks**
-2612.31735v1 by Ridlo Abelian
-
-Production Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture, and public services fail systematically under off-the-shelf English-centric model stacks due to short context limits, unredacted national identifiers violating Indonesia's Personal Data Protection Law (UU PDP No. 27/2022), dialect and code-switching collapse, domain hallucination, and edge quantization instability. We present NusaStack v2.4 and NusaBench 1.0, an open-weight, zero-PyTorch 15-model sovereign Indonesian AI suite spanning 12-genre multimodal document OCR (NusaDoc v3.0: 3.01%->95.14% exact record, 99.52% field accuracy across n=432 with standalone Q4_K_M + mmproj GGUF), speech ASR/TTS (NusaVoice, NusaSpeak), UU-PDP privacy guardrails (TamengNusa: 0.9756 ONNX / 0.9967 judge F1), eight Nusantara regional varieties (NusaDialek-4B: 11.25%->70.00% register accuracy, 96.74% strict code-switch JSON), 8K Matryoshka retrieval (NusaRAG: 0.994570 cosine parity at 162.85 MB, 26.4 ms/query), six vertical 8B specialists (NusaEdu-8B 69.72%, NusaHukum-8B 68.61%, NusaMed-8B 75.83% with 100% IGD triage recall, NusaFin-8B 63.06% with 66.67% live SQLite, NusaCode-8B 48.89% v1 exec, NusaAgri-8B 60.56% v1 exact), tool-calling agents (NusaAgent-4B 99.76%, NusaAgent-8B v2), and token-level span auditing (NusaVerif: 0.9824 long-context F1, 0.0000 drop). Using sensitivity-guided DP knapsack GGUF quantization (LAMQ Tier B, 1.95 GB), 4B edge models match BF16 accuracy (99.76% at 87.65 tok/s) without the 54.98-60.77 MB/tok cold flash I/O bottleneck of 35B MoE models. We release NusaBench 1.0 (pip/CLI zero-leakage and SHA-256 parity auditor), all 18 clean-room benchmarks, 31 models, and 19 interactive Spaces openly.
 
 摘要：
 
